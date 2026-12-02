@@ -1,12 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-02T13:19:49Z",
+ "updated": "2026-12-02T14:14:37.329Z",
  "stories": [
   {
    "id": "ibrand",
    "title": "آي براند",
    "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@19926f140647dcb7f617f484197b331e8f695c45/stories/media/g-c.webp",
-   "ttl": 24,
    "slides": [
     {
      "id": "ib1",
@@ -35,8 +34,27 @@
      "type": "image",
      "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@19926f140647dcb7f617f484197b331e8f695c45/stories/media/g-city.webp",
      "t": "2026-12-02T13:19:49Z"
+    },
+    {
+     "id": "xmx67iynnekz",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@82633e378978c102a4815b7a692cc3c3e8e8a58e/stories/media/imx67ixb5f15.webp",
+     "t": "2026-12-02T14:14:26.291Z"
+    },
+    {
+     "id": "xmx67j07svpu",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@36b3c490558a01f25ae88de4d6329addd1f709f0/stories/media/imx67iyqthc8.webp",
+     "t": "2026-12-02T14:14:28.312Z"
+    },
+    {
+     "id": "xmx67j1ocjsv",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@40ce9258f8b01036af9061276d2c6f113c28b7c1/stories/media/imx67j0b59x4.webp",
+     "t": "2026-12-02T14:14:30.204Z"
     }
-   ]
+   ],
+   "ttl": 24
   },
   {
    "id": "gift",
