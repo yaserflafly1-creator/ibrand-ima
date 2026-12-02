@@ -68,6 +68,20 @@
    ]
   },
   {
+   "id": "branches",
+   "title": "فروعنا",
+   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@1ffa15832c0883fbb0be1fdfb569ea92b6d25486/stories/media/branches-c.webp",
+   "slides": [
+    {
+     "id": "br1",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@1ffa15832c0883fbb0be1fdfb569ea92b6d25486/stories/media/branches.webp",
+     "link": "/ar/pages/lp1304367330/1927573594",
+     "cta": "شوف الفروع"
+    }
+   ]
+  },
+  {
    "id": "babyjoy",
    "title": "بيبي جوي",
    "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/babyjoy-c.webp",
