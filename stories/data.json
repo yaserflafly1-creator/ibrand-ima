@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-02T15:05:33Z",
+ "updated": "2026-12-02T15:07:56.454Z",
  "stories": [
   {
    "id": "ibrand",
@@ -24,18 +24,6 @@
      "t": "2026-12-02T13:19:49Z"
     },
     {
-     "id": "ib3",
-     "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@19926f140647dcb7f617f484197b331e8f695c45/stories/media/g-wheel.webp",
-     "t": "2026-12-02T13:19:49Z"
-    },
-    {
-     "id": "ib4",
-     "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@19926f140647dcb7f617f484197b331e8f695c45/stories/media/g-city.webp",
-     "t": "2026-12-02T13:19:49Z"
-    },
-    {
      "id": "xmx67iynnekz",
      "type": "image",
      "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@82633e378978c102a4815b7a692cc3c3e8e8a58e/stories/media/imx67ixb5f15.webp",
@@ -52,6 +40,12 @@
      "type": "image",
      "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@40ce9258f8b01036af9061276d2c6f113c28b7c1/stories/media/imx67j0b59x4.webp",
      "t": "2026-12-02T14:14:30.204Z"
+    },
+    {
+     "id": "xmx69fpquvot",
+     "type": "video",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@b5c355a501029c47b003fc5871d37a6868f26b64/stories/media/vmx69fcfk95q.mp4",
+     "t": "2026-12-02T15:07:54.006Z"
     }
    ],
    "ttl": 24
