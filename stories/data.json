@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-02T14:14:37.329Z",
+ "updated": "2026-12-02T15:05:33Z",
  "stories": [
   {
    "id": "ibrand",
@@ -74,7 +74,7 @@
   {
    "id": "mag",
    "title": "مجلة العروض",
-   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/mag-c.webp",
+   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@a8e6efc4f0c3e4d75fc5078e7a5dc45825318a72/stories/media/mag-fire-c.webp",
    "slides": [
     {
      "id": "mag1",
