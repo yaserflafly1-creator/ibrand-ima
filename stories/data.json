@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "updated": "2026-12-02",
+ "stories": [
+  {
+   "id": "gift",
+   "title": "افتح هديتك",
+   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/gift-c.webp",
+   "slides": [
+    {
+     "id": "gift1",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/gift.webp",
+     "link": "/ar/pages/lp1304367330/979841523",
+     "cta": "افتح الهدية"
+    }
+   ],
+   "exp": "2026-12-05"
+  },
+  {
+   "id": "mag",
+   "title": "مجلة العروض",
+   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/mag-c.webp",
+   "slides": [
+    {
+     "id": "mag1",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/mag.webp",
+     "link": "/ar/pages/lp1304367330/1029586759",
+     "cta": "تصفّح المجلة"
+    }
+   ]
+  },
+  {
+   "id": "babyjoy",
+   "title": "بيبي جوي",
+   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/babyjoy-c.webp",
+   "slides": [
+    {
+     "id": "babyjoy1",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/babyjoy.webp",
+     "link": "/ar/pages/lp1304367330/373665518",
+     "cta": "شوف الصفحة"
+    }
+   ]
+  },
+  {
+   "id": "cetaphil",
+   "title": "سيتافيل",
+   "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/cetaphil-c.webp",
+   "slides": [
+    {
+     "id": "cetaphil1",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@4c70a1800a322d302c45278d2cd9210d9917561f/stories/media/cetaphil.webp",
+     "link": "/ar/pages/lp1304367330/1930147319",
+     "cta": "شوف الصفحة"
+    }
+   ]
+  }
+ ]
+}
