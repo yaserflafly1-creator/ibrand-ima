@@ -1,0 +1,1064 @@
+[
+ {
+  "order": 0,
+  "id": 1942889418,
+  "label": "سلايدر منتجات كأس العالم",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "سلايدر منتجات كأس العالم",
+  "code_file": null
+ },
+ {
+  "order": 1,
+  "id": 533237271,
+  "label": "شريط الإعلان المتحرك (53 فرع - يفتح صفحة فروعنا)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-533237271.html"
+ },
+ {
+  "order": 2,
+  "id": 621759710,
+  "label": "محتوى HTML",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-621759710.html"
+ },
+ {
+  "order": 3,
+  "id": 369248440,
+  "label": "حركة الأيقونات + تبويب العروض بالنار + زر المجلة (لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-369248440.html"
+ },
+ {
+  "order": 4,
+  "id": 1287582536,
+  "label": "بوب أب مجلة العروض (يظهر مرة كل 24 ساعة بعد إغلاق نافذة التوصيل - للإيقاف أخفِ العنصر)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 5,
+  "id": 1302376971,
+  "label": "زرّا العروض والمجلة - جوال وتطبيق",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1302376971.html"
+ },
+ {
+  "order": 6,
+  "id": 1779392202,
+  "label": "ستوري المتجر (دوائر الهايلايت) - تُدار من لوحة الستوري",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1779392202.html"
+ },
+ {
+  "order": 7,
+  "id": 1242339294,
+  "label": "السلايدر الرئيسي - جوال (شِلت منه بنرات الجمعة البيضاء 6/12)",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 8,
+  "id": 822159644,
+  "label": "تنسيق عروض مميزة (CSS - لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-822159644.html"
+ },
+ {
+  "order": 9,
+  "id": 770875637,
+  "label": "أيقونات التصنيفات - جوال",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 10,
+  "id": 568394953,
+  "label": "صور متحركة (محسنة)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 11,
+  "id": 669628127,
+  "label": "السلايدر الرئيسي - كمبيوتر (شِلت منه بنرات الجمعة البيضاء 6/12)",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 12,
+  "id": 1343586804,
+  "label": "أيقونات التصنيفات - كمبيوتر",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 13,
+  "id": 1993230726,
+  "label": "الجمعة البيضاء 1 - جوال - سلايدر عريض الأطفال (5 بنرات حليب)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 14,
+  "id": 1818138241,
+  "label": "الجمعة البيضاء 2 - جوال - مزدوج الأطفال (فابي ميلك + سودوهيل)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 15,
+  "id": 1710093196,
+  "label": "الجمعة البيضاء 3 - جوال - سلايدر عريض الجسم (جونسون، دوف، ريكسونا، لوكس)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 16,
+  "id": 26685838,
+  "label": "الجمعة البيضاء 4 - جوال - مزدوج الجسم (ميا + لايفبوي)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 17,
+  "id": 760840072,
+  "label": "الجمعة البيضاء - جوال 5: سلايدر الشعر (هيربل، صانسيلك)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 18,
+  "id": 2133302921,
+  "label": "الجمعة البيضاء 6 - جوال - مزدوج (تريسمي + ليسترين)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 19,
+  "id": 451533963,
+  "label": "الجمعة البيضاء 7 - جوال - سلايدر عريض السيدات والبشرة (كيرفري، إيجو كيو في)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 20,
+  "id": 1958149012,
+  "label": "الجمعة البيضاء - جوال 8: مزدوج (أفنت، إيفرفيت)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 21,
+  "id": 900908179,
+  "label": "الجمعة البيضاء 1 - كمبيوتر - سلايدر عريض الأطفال (5 بنرات حليب)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 22,
+  "id": 1365508765,
+  "label": "الجمعة البيضاء 2 - كمبيوتر - مزدوج الأطفال (فابي ميلك + سودوهيل)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 23,
+  "id": 591471006,
+  "label": "الجمعة البيضاء 3 - كمبيوتر - سلايدر عريض الجسم (جونسون، دوف، ريكسونا، لوكس)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 24,
+  "id": 2100183199,
+  "label": "الجمعة البيضاء 4 - كمبيوتر - مزدوج الجسم (ميا + لايفبوي)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 25,
+  "id": 416386713,
+  "label": "الجمعة البيضاء - ويب 5: سلايدر الشعر (هيربل، صانسيلك)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 26,
+  "id": 1790881178,
+  "label": "الجمعة البيضاء 6 - كمبيوتر - مزدوج (تريسمي + ليسترين)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 27,
+  "id": 1151061147,
+  "label": "الجمعة البيضاء 7 - كمبيوتر - سلايدر عريض السيدات والبشرة (كيرفري، إيجو كيو في)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 28,
+  "id": 375450596,
+  "label": "الجمعة البيضاء - ويب 8: مزدوج (أفنت، إيفرفيت)",
+  "visible": false,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 29,
+  "id": 1688475480,
+  "label": "عروض واو 11.11 (مؤقت - يُخفى بعد انتهاء العرض)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 30,
+  "id": 1349431586,
+  "label": "عروض مميزة - كمبيوتر (مؤقت: يعرض المنتجات المخفّضة حاليًا تلقائيًا - كان قائمة تصنيفات)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1349431586.html"
+ },
+ {
+  "order": 31,
+  "id": 575393827,
+  "label": "عروض مميزة - جوال (مؤقت: يعرض المنتجات المخفّضة حاليًا تلقائيًا - كان قائمة تصنيفات)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-575393827.html"
+ },
+ {
+  "order": 32,
+  "id": 720912198,
+  "label": "اشترِ أكثر ووفّر: سمايل 1+1 (31/12) + بيني تشيك (10/12) - تحديث يدوي للماركات والتواريخ",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-720912198.html"
+ },
+ {
+  "order": 33,
+  "id": 1529572983,
+  "label": "كوبون + تخفيضات مباشرة",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1529572983.html"
+ },
+ {
+  "order": 34,
+  "id": 1174923552,
+  "label": "باكدجات الروتين الشتوية (تختفي كل باكدج بانتهاء عرضها)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1174923552.html"
+ },
+ {
+  "order": 35,
+  "id": 216499727,
+  "label": "عروض مميزة القديم - كمبيوتر (مخفي)",
+  "visible": false,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 36,
+  "id": 1907807704,
+  "label": "عروض مميزة القديم - جوال (مخفي)",
+  "visible": false,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 37,
+  "id": 2142791621,
+  "label": "عروض حسب القسم (تبويبات - التصنيفات داخل الكود)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 38,
+  "id": 222208842,
+  "label": "تسوّق حسب احتياجك",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-222208842.html"
+ },
+ {
+  "order": 39,
+  "id": 745597503,
+  "label": "شريط متحرك مزدوج 1 + خلفية المتجر + تنسيق الماركات (لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-745597503.html"
+ },
+ {
+  "order": 40,
+  "id": 1590469896,
+  "label": "الأكثر مبيعاً",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 41,
+  "id": 19728046,
+  "label": "فاصل 1",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-19728046.html"
+ },
+ {
+  "order": 42,
+  "id": 993767382,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 43,
+  "id": 818547921,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 44,
+  "id": 1393173935,
+  "label": "فاصل 2",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1393173935.html"
+ },
+ {
+  "order": 45,
+  "id": 1133845472,
+  "label": "منتجات متحركة",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 46,
+  "id": 752305320,
+  "label": "فاصل 3",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-752305320.html"
+ },
+ {
+  "order": 47,
+  "id": 1409607112,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 48,
+  "id": 1584765133,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور متحركة (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 49,
+  "id": 2145374198,
+  "label": "منتجات مميزة",
+  "visible": true,
+  "type": "featured_products",
+  "najm_type": "منتجات مميزة",
+  "code_file": null
+ },
+ {
+  "order": 50,
+  "id": 851598019,
+  "label": "الكورية ديسكتوب - نسخة - نسخة",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 51,
+  "id": 212826572,
+  "label": "الكورية موبايل - نسخة",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 52,
+  "id": 1625635778,
+  "label": "منتجات الكورية",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 53,
+  "id": 641212692,
+  "label": "منتجات قد تعجبك (عشوائي)",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 54,
+  "id": 2126275497,
+  "label": "فاصل 4",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-2126275497.html"
+ },
+ {
+  "order": 55,
+  "id": 1863194008,
+  "label": "العناية بالأم والطفل ديسكتوب",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 56,
+  "id": 461442544,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 57,
+  "id": 105865963,
+  "label": "بنر مزدوج اطفال ديسكتوب",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 58,
+  "id": 1970154737,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 59,
+  "id": 914067940,
+  "label": "منتجات متحركة",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 60,
+  "id": 118868156,
+  "label": "فاصل 5",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-118868156.html"
+ },
+ {
+  "order": 61,
+  "id": 954938521,
+  "label": "بنر الغسول ديسكتوب",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 62,
+  "id": 1196116978,
+  "label": "بنر الغسول موبايل",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 63,
+  "id": 179327898,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 64,
+  "id": 286288627,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 65,
+  "id": 1688040091,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 66,
+  "id": 1660848636,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 67,
+  "id": 1828112366,
+  "label": "منتجات العناية بالبشرة",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 68,
+  "id": 1879392277,
+  "label": "الأعلى تقييماً",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 69,
+  "id": 1142002107,
+  "label": "فاصل 6",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1142002107.html"
+ },
+ {
+  "order": 70,
+  "id": 4239589,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 71,
+  "id": 1021028605,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 72,
+  "id": 1378738150,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 73,
+  "id": 245413886,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 74,
+  "id": 1054074607,
+  "label": "منتجات العناية بالشعر",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 75,
+  "id": 682214409,
+  "label": "حلول تساقط الشعر",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 76,
+  "id": 1800855239,
+  "label": "عنوان مع أيقونة",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "عنوان مع أيقونة ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 77,
+  "id": 428457926,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 78,
+  "id": 1161035200,
+  "label": "عنوان مع أيقونة",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "عنوان مع أيقونة ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 79,
+  "id": 387456193,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 80,
+  "id": 301904004,
+  "label": "فاصل 7",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-301904004.html"
+ },
+ {
+  "order": 81,
+  "id": 738918119,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 82,
+  "id": 1485690623,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 83,
+  "id": 2044141024,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 84,
+  "id": 711652856,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 85,
+  "id": 1270627553,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 86,
+  "id": 70718713,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 87,
+  "id": 630807522,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 88,
+  "id": 1444688890,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 89,
+  "id": 146277864,
+  "label": "منتجات متحركة",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 90,
+  "id": 1414726155,
+  "label": "مزيلات العرق الأكثر طلباً",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 91,
+  "id": 1033961094,
+  "label": "فاصل 8",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1033961094.html"
+ },
+ {
+  "order": 92,
+  "id": 2003204835,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 93,
+  "id": 603542267,
+  "label": "بنر عريض محسن ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "بنر عريض محسن ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 94,
+  "id": 1095539180,
+  "label": "بنر الفيتامينات مزدوج ديسكتوب",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 95,
+  "id": 2110157252,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 96,
+  "id": 321501421,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 97,
+  "id": 1336709317,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "صور/بنرات (محسنة) ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 98,
+  "id": 1518675177,
+  "label": "منتجات متحركة",
+  "visible": true,
+  "type": "products_slider",
+  "najm_type": "منتجات متحركة",
+  "code_file": null
+ },
+ {
+  "order": 99,
+  "id": 2120026424,
+  "label": "شريط متحرك مزدوج 2 (53 فرع)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-2120026424.html"
+ },
+ {
+  "order": 100,
+  "id": 1251135652,
+  "label": "برنامج نقاط الولاء",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1251135652.html"
+ },
+ {
+  "order": 101,
+  "id": 1811514087,
+  "label": "إصلاح تنسيق العناصر على الآيفون + فحص (لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 102,
+  "id": 66830779,
+  "label": "تخفيف الحركات على الآيفون فقط (توهج الأزرار وحركة الأيقونات) - الأندرويد ما يتأثر",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-66830779.html"
+ },
+ {
+  "order": 103,
+  "id": 611889035,
+  "label": "زر عائم «افتح هديتك» كوبون BF26 (يختفي 6/12)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 104,
+  "id": 410288265,
+  "label": "إخفاء الباكدج غير المتوفر في فرع العميل (CSS)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-410288265.html"
+ },
+ {
+  "order": 105,
+  "id": 676505550,
+  "label": "خدماتنا",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "خدماتنا",
+  "code_file": null
+ },
+ {
+  "order": 106,
+  "id": 1235545847,
+  "label": "الماركات التجارية",
+  "visible": true,
+  "type": "custom_component",
+  "najm_type": "الماركات التجارية ( نجم )",
+  "code_file": null
+ },
+ {
+  "order": 107,
+  "id": 878855146,
+  "label": "آراء العملاء",
+  "visible": true,
+  "type": "testimonial",
+  "najm_type": "آراء العملاء",
+  "code_file": null
+ },
+ {
+  "order": 108,
+  "id": 2051000015,
+  "label": "أسئلة على البال؟",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "أسئلة على البال؟",
+  "code_file": null
+ },
+ {
+  "order": 109,
+  "id": 1702615212,
+  "label": "شريط الثقة + تنسيق عناوين السلايدرات + أيقونات خدماتنا (53 فرع - يفتح فروعنا)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1702615212.html"
+ },
+ {
+  "order": 110,
+  "id": 1551649491,
+  "label": "",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "شريط عروض اليوم الوطني 96 المطور",
+  "code_file": null
+ },
+ {
+  "order": 111,
+  "id": 1199685260,
+  "label": "صورة بنر باكدجات الروتين (CSS - لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 112,
+  "id": 1928548966,
+  "label": "تسريع الصفحة: تحميل الأقسام عند الوصول لها (CSS - لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1928548966.html"
+ },
+ {
+  "order": 113,
+  "id": 1226848846,
+  "label": "باكدجات الروتين: تغيير إيموجي روتين الشعر (لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 114,
+  "id": 1020603858,
+  "label": "توحيد ألوان الأقسام (CSS) + فحص مؤقت ?ibdbg=1",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1020603858.html"
+ },
+ {
+  "order": 115,
+  "id": 802989762,
+  "label": "بنر جونسون + بيور بيوتي + بيبي جوي (يختفي 6/12)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 116,
+  "id": 131655800,
+  "label": "بطاقات ماركات جونسون + بيور بيوتي + بيبي جوي (تختفي 6/12)",
+  "visible": false,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": null
+ },
+ {
+  "order": 117,
+  "id": 1271961208,
+  "label": "الباكدجات: شكل مضغوط (CSS - أخفِه ليرجع الشكل الكبير)",
+  "visible": true,
+  "type": "bundle_component",
+  "najm_type": "محتوى HTML",
+  "code_file": "home/component-1271961208.html"
+ }
+]

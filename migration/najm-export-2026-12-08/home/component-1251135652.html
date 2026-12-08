@@ -1,0 +1,53 @@
+<style>
+.ib-loyal{position:relative;overflow:hidden;border-radius:24px;padding:26px 24px;margin:22px 0;background:linear-gradient(135deg,#202848 0%,#2d3a6b 60%,#19b9b8 150%);color:#fff}
+.ib-loyal::after{content:"";position:absolute;left:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:rgba(236,105,158,.22)}
+.ib-loyal>*{position:relative;z-index:1}
+.ib-loyal__head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ib-loyal__tag{display:inline-block;background:#ec699e;color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:3px 12px}
+.ib-loyal__t{font-size:28px;font-weight:900;margin:10px 0 4px;line-height:1.25}
+.ib-loyal__t em{font-style:normal;color:#ffd166}
+.ib-loyal__s{font-size:14px;opacity:.9;line-height:1.6}
+.ib-loyal__btn{flex:0 0 auto;background:#ec699e;color:#fff;font-weight:900;font-size:15px;border-radius:999px;padding:11px 24px;text-decoration:none;box-shadow:0 6px 16px rgba(236,105,158,.35)}
+.ib-sub{font-size:14px;font-weight:800;margin:20px 0 10px;opacity:.95}
+.ib-earn{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ib-earn__i{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px}
+.ib-earn__ic{flex:0 0 38px;height:38px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.ib-earn__ic svg{width:19px;height:19px;fill:none;stroke:#202848;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ib-earn__p{font-size:16px;font-weight:900;color:#ffd166;line-height:1.1}
+.ib-earn__l{font-size:12px;opacity:.85;margin-top:2px}
+.ib-rew{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.ib-rew__i{background:#fff;color:#202848;border-radius:16px;padding:12px 10px;text-align:center}
+.ib-rew__v{font-size:24px;font-weight:900;color:#ee2a67;line-height:1}
+.ib-rew__v small{font-size:12px;font-weight:800}
+.ib-rew__p{font-size:12px;font-weight:700;color:#6b7280;margin-top:5px}
+.ib-loyal__note{font-size:12px;opacity:.75;margin-top:14px}
+@media(max-width:767px){.ib-loyal{padding:20px 14px}.ib-loyal__t{font-size:22px}.ib-loyal__btn{width:100%;text-align:center}.ib-earn{grid-template-columns:1fr 1fr;gap:8px}.ib-earn__i{padding:10px 8px;gap:8px}.ib-earn__ic{flex-basis:32px;height:32px}.ib-rew{display:flex;overflow-x:auto;gap:8px;scrollbar-width:none}.ib-rew::-webkit-scrollbar{display:none}.ib-rew__i{flex:0 0 38%}}
+</style>
+<div class="container">
+<div class="ib-loyal">
+  <div class="ib-loyal__head">
+    <div>
+      <span class="ib-loyal__tag">برنامج نقاط اي براند</span>
+      <div class="ib-loyal__t">استرجع <em>2%</em> من كل طلب كنقاط</div>
+      <div class="ib-loyal__s">كل ريال تصرفه = 2 نقطة، وكل 1000 نقطة = 10 ريال خصم على طلبك القادم</div>
+    </div>
+    <a class="ib-loyal__btn" href="https://ibrand.com.sa/ar/loyalty">شوف نقاطك ←</a>
+  </div>
+  <div class="ib-sub">طرق كسب النقاط</div>
+  <div class="ib-earn">
+    <div class="ib-earn__i"><div class="ib-earn__ic"><svg viewBox="0 0 24 24"><path d="M6 2L4 7v14h16V7l-2-5z"/><path d="M4 7h16"/><path d="M16 11a4 4 0 0 1-8 0"/></svg></div><div><div class="ib-earn__p">2 نقطة</div><div class="ib-earn__l">لكل ريال تتسوّق فيه</div></div></div>
+    <div class="ib-earn__i"><div class="ib-earn__ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><div><div class="ib-earn__p">200 نقطة</div><div class="ib-earn__l">عند إكمال بياناتك</div></div></div>
+    <div class="ib-earn__i"><div class="ib-earn__ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><div><div class="ib-earn__p">150 نقطة</div><div class="ib-earn__l">عند تقييم طلباتك</div></div></div>
+    <div class="ib-earn__i"><div class="ib-earn__ic"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></div><div><div class="ib-earn__p">150 نقطة</div><div class="ib-earn__l">عند مشاركة رابطك</div></div></div>
+  </div>
+  <div class="ib-sub">استبدل نقاطك بكوبونات خصم</div>
+  <div class="ib-rew">
+    <div class="ib-rew__i"><div class="ib-rew__v">10 <small>ريال</small></div><div class="ib-rew__p">1000 نقطة</div></div>
+    <div class="ib-rew__i"><div class="ib-rew__v">20 <small>ريال</small></div><div class="ib-rew__p">2000 نقطة</div></div>
+    <div class="ib-rew__i"><div class="ib-rew__v">30 <small>ريال</small></div><div class="ib-rew__p">3000 نقطة</div></div>
+    <div class="ib-rew__i"><div class="ib-rew__v">40 <small>ريال</small></div><div class="ib-rew__p">4000 نقطة</div></div>
+    <div class="ib-rew__i"><div class="ib-rew__v">50 <small>ريال</small></div><div class="ib-rew__p">5000 نقطة</div></div>
+  </div>
+  <div class="ib-loyal__note">* النقاط صالحة لمدة 3 أشهر من تاريخ الكسب</div>
+</div>
+</div>

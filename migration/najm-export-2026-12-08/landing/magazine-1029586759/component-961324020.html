@@ -1,0 +1,9 @@
+<style>#mg-multi,#mg [data-go="mg-multi"]{display:none!important}</style><script type="text/plain" id="mg-end-js">(function(){try{if(window.__mgEnd)return;window.__mgEnd=1;
+var END=[1121289049,30940598,195062636,2138012337,1855963483,481469018,946139044,1605818707,938737333,139047083,1088173231,1995904430,1896834136,763517872,1403337911,172035749,835161155,689379901],n=0,k=0;
+(function go(){var L=document.querySelectorAll('#mg-pages .mg-pl');if(!L.length){if(++n<100)setTimeout(go,150);return}
+[].forEach.call(L,function(d){var a;try{a=JSON.parse(d.getAttribute('data-ids'))}catch(e){return}
+var b=a.filter(function(i){return END.indexOf(i)<0});if(b.length===a.length||!b.length)return;
+var v=JSON.stringify(b);d.setAttribute('data-ids',v);
+if(d.__f){d.innerHTML='<salla-products-list source="categories" source-value="'+v+'" limit="'+d.getAttribute('data-l')+'"></salla-products-list>';
+var al=d.nextElementSibling;if(al&&al.classList.contains('mg-all')){var s=al.querySelector('salla-products-slider');if(s){var x=document.createElement('salla-products-slider');x.setAttribute('source','categories');x.setAttribute('source-value',v);x.setAttribute('limit','32');x.setAttribute('block-title',' ');x.setAttribute('slider-id','mg-sl-e'+(k++));s.parentNode.replaceChild(x,s)}var bt=al.querySelector('[data-more]');if(bt)bt.setAttribute('data-more',v)}}});
+})()}catch(e){}})();</script><img src="data:,x" alt="" style="display:none" onerror="try{new Function(document.getElementById('mg-end-js').textContent)()}catch(e){}">

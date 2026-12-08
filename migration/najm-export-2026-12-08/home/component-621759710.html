@@ -1,0 +1,43 @@
+<style>.s-block--bundle-html-content:has(#ibapp-js){margin:0!important;padding:0!important;min-height:0!important}
+.ibapp-ov{position:fixed;inset:0;background:rgba(32,40,72,.45);z-index:99998;opacity:0;transition:opacity .3s;backdrop-filter:blur(2px)}
+.ibapp{position:fixed;z-index:99999;direction:rtl;font-family:inherit;background:#fff;box-shadow:0 20px 60px rgba(32,40,72,.3);transition:transform .35s cubic-bezier(.2,.9,.3,1.2),opacity .3s;opacity:0;overflow:hidden}
+.ibapp.on,.ibapp-ov.on{opacity:1}
+.ibapp__top{background:linear-gradient(135deg,#fde8f0 0%,#fff 55%,#e4f7f7 100%);padding:22px 22px 14px;text-align:center;position:relative}
+.ibapp__x{position:absolute;top:12px;left:12px;width:32px;height:32px;border-radius:50%;border:0;background:#fff;color:#202848;font-size:20px;line-height:32px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.ibapp__logo{width:74px;height:74px;border-radius:20px;background:#fff url(https://cdn.files.salla.network/homepage/1972477543/1e1e2502-690f-4be3-a6ff-f4f9afa82d14.webp) center/86% no-repeat;box-shadow:0 8px 22px rgba(236,105,158,.25);margin:0 auto 12px}
+.ibapp__t{font-size:21px;font-weight:800;color:#202848;margin:0 0 6px;line-height:1.35}
+.ibapp__t b{color:#ec699e}
+.ibapp__s{font-size:14px;color:#5b6077;margin:0;line-height:1.6}
+.ibapp__list{list-style:none;margin:0;padding:14px 22px 4px;display:grid;gap:9px}
+.ibapp__list li{display:flex;align-items:center;gap:10px;font-size:14px;color:#202848;font-weight:600}
+.ibapp__list i{flex:0 0 28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:14px;font-weight:800}
+.ibapp__btns{display:flex;gap:10px;padding:14px 22px 8px}
+.ibapp__b{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;height:50px;border-radius:14px;background:#202848;color:#fff!important;font-weight:800;font-size:15px;text-decoration:none!important}
+.ibapp__b svg{width:20px;height:20px;fill:#fff}
+.ibapp__b--p{background:linear-gradient(90deg,#ec699e,#ee2a67)}
+.ibapp__later{display:block;margin:4px auto 16px;background:none;border:0;color:#8a8fa3;font-size:13px;cursor:pointer;text-decoration:underline}
+.ibapp__dbg{font-size:10px;color:#999;padding:0 16px 10px;direction:ltr;word-break:break-all}
+@media(max-width:767px){.ibapp{left:0;right:0;bottom:0;border-radius:24px 24px 0 0;transform:translateY(100%);padding-bottom:env(safe-area-inset-bottom)}.ibapp.on{transform:translateY(0)}.ibapp::before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:#e3d6dc;margin:8px auto 0}}
+@media(min-width:768px){.ibapp{width:420px;left:50%;top:50%;border-radius:24px;transform:translate(-50%,-46%) scale(.96)}.ibapp.on{transform:translate(-50%,-50%) scale(1)}}</style><script type="text/plain" id="ibapp-js">(function(){try{
+if(window.__ibappDone)return;window.__ibappDone=1;
+var ua=navigator.userAgent||'',dbg=/[?&]ibua=1/.test(location.search);
+var isIOS=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var isAnd=/Android/i.test(ua);
+var inApp=/; wv\)|Salla/i.test(ua)||(isIOS&&!/Safari/i.test(ua))||!!window.flutter_inappwebview||!!window.ReactNativeWebView;
+var ls=null;try{ls=window.localStorage}catch(e){}
+var K='ibAppPopUntil',now=Date.now();
+function snooze(d){try{ls&&ls.setItem(K,String(now+d*864e5))}catch(e){}}
+if(!dbg){if(inApp)return;try{if(ls&&+ls.getItem(K)>now)return}catch(e){}}
+var IOS='https://apps.apple.com/app/id1530038364',AND='https://play.google.com/store/apps/details?id=com.salla.ibrand';
+var btns=isIOS?'<a class="ibapp__b ibapp__b--p" data-go href="'+IOS+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg> حمّل من App Store</a>':isAnd?'<a class="ibapp__b ibapp__b--p" data-go href="'+AND+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 2.5v19c0 .4.4.6.7.4l16-9.5c.3-.2.3-.6 0-.8l-16-9.5C4.4 1.9 4 2.1 4 2.5z"/></svg> حمّل من Google Play</a>':'<a class="ibapp__b" data-go href="'+IOS+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg> App Store</a><a class="ibapp__b ibapp__b--p" data-go href="'+AND+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 2.5v19c0 .4.4.6.7.4l16-9.5c.3-.2.3-.6 0-.8l-16-9.5C4.4 1.9 4 2.1 4 2.5z"/></svg> Google Play</a>';
+var ov=document.createElement('div');ov.className='ibapp-ov';
+var bx=document.createElement('div');bx.className='ibapp';bx.setAttribute('role','dialog');bx.setAttribute('aria-label','حمّل تطبيق اي براند');
+bx.innerHTML='<div class="ibapp__top"><button class="ibapp__x" aria-label="إغلاق" data-x>&times;</button><div class="ibapp__logo"></div><p class="ibapp__t">تسوّق أسرع مع <b>تطبيق اي براند</b></p><p class="ibapp__s">صيدليتك في جوالك، كل شي بضغطة</p></div>'+
+'<ul class="ibapp__list"><li><i style="background:#fde8f0;color:#ec699e">%</i>أول من يعرف بالعروض والتخفيضات</li><li><i style="background:#e4f7f7;color:#19b9b8">&#10003;</i>تابع طلبك لحظة بلحظة</li><li><i style="background:#fff4d6;color:#e0a100">&#9733;</i>اجمع نقاط الولاء مع كل طلب</li></ul>'+
+'<div class="ibapp__btns">'+btns+'</div><button class="ibapp__later" data-x>ليس الآن</button>'+(dbg?'<div class="ibapp__dbg">inApp='+inApp+' | '+ua.replace(/</g,'')+'</div>':'');
+document.body.appendChild(ov);document.body.appendChild(bx);
+function close(d){bx.classList.remove('on');ov.classList.remove('on');snooze(d);setTimeout(function(){bx.remove();ov.remove()},400)}
+ov.onclick=function(){close(3)};
+bx.addEventListener('click',function(e){var t=e.target.closest('[data-x],[data-go]');if(!t)return;if(t.hasAttribute('data-x')){close(3)}else{snooze(30);setTimeout(function(){close(30)},300)}});
+setTimeout(function(){ov.classList.add('on');bx.classList.add('on')},dbg?300:4000);
+}catch(e){}})();</script><img src="data:,x" alt="" style="display:none" onerror="try{new Function(document.getElementById('ibapp-js').textContent)()}catch(e){}">

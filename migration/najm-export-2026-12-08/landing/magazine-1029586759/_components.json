@@ -1,0 +1,298 @@
+[
+ {
+  "order": 0,
+  "id": 1682800707,
+  "label": "رأس الصفحة",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 1,
+  "id": 908767052,
+  "label": "مقدمة الصفحة",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 2,
+  "id": 66571853,
+  "label": "عداد تنازلي",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 3,
+  "id": 1574759758,
+  "label": "مميزات المنتج",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 4,
+  "id": 800656463,
+  "label": "معرض صور",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 5,
+  "id": 2038836040,
+  "label": "اراء العملاء محسن",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 6,
+  "id": 1264798281,
+  "label": "الشراء السريع",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 7,
+  "id": 625502538,
+  "label": "الأسئلة الشائعة",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 8,
+  "id": 300214959,
+  "label": "محتوى نصي",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 9,
+  "id": 1508347953,
+  "label": "مجلة العروض (الكود كامل - الأقسام داخل الكود)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1508347953.html"
+ },
+ {
+  "order": 10,
+  "id": 1029302401,
+  "label": "خلفيات المنتجات الكبيرة في المجلة (CSS - لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1029302401.html"
+ },
+ {
+  "order": 11,
+  "id": 1876652783,
+  "label": "خلفيات الأقسام المتحركة في المجلة (CSS - لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1876652783.html"
+ },
+ {
+  "order": 12,
+  "id": 489112434,
+  "label": "صور حقيقية لأقسام المجلة (CSS - للإلغاء أخفِ العنصر)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-489112434.html"
+ },
+ {
+  "order": 13,
+  "id": 612191288,
+  "label": "المجلة: تبديل المنتجات المميزة + أقسام الجسم والسيدات والفم والأسنان والرجال (لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-612191288.html"
+ },
+ {
+  "order": 14,
+  "id": 843162485,
+  "label": "المجلة: شريط التنقل + تخفيف الحركة + صور كانفا للمنتجات المميزة (لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-843162485.html"
+ },
+ {
+  "order": 15,
+  "id": 774315567,
+  "label": "مخزن صور كانفا 1 (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 16,
+  "id": 1441356841,
+  "label": "مخزن صور كانفا 2 (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 17,
+  "id": 107754497,
+  "label": "مخزن صور كانفا 3 (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 18,
+  "id": 1319503574,
+  "label": "المجلة: تثبيت المنتجات المميزة + مقاس صورها + تعبئة الفراغات (لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1319503574.html"
+ },
+ {
+  "order": 19,
+  "id": 2104435027,
+  "label": "مخزن صور كانفا 4 (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 20,
+  "id": 1978294250,
+  "label": "باكدجات الروتين الشتوية (تختفي كل باكدج بانتهاء عرضها)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1978294250.html"
+ },
+ {
+  "order": 21,
+  "id": 1293643740,
+  "label": "مخزن صور الباكدجات 1 (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 22,
+  "id": 484978723,
+  "label": "مخزن صور الباكدجات 2 (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 23,
+  "id": 175676718,
+  "label": "معرض صور",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 24,
+  "id": 292478349,
+  "label": "المجلة: صورة بنر باكدجات الروتين (CSS - لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 25,
+  "id": 514232416,
+  "label": "المجلة: إيقاف حركة الخلفيات للسرعة (CSS - احذفه لترجع الحركة)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-514232416.html"
+ },
+ {
+  "order": 26,
+  "id": 453859663,
+  "label": "المجلة: تغيير إيموجي روتين الشعر في الباكدجات (لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 27,
+  "id": 246566099,
+  "label": "المجلة: توحيد ألوان الأقسام والباكدجات (CSS - احذفه لترجع الألوان)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-246566099.html"
+ },
+ {
+  "order": 28,
+  "id": 2042217923,
+  "label": "المجلة: قسم عروض جونسون 1+50% + تصاميمه (يختفي تلقائياً بعد 5/12 - لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 29,
+  "id": 1881543859,
+  "label": "معرض صور",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 30,
+  "id": 1789092963,
+  "label": "المجلة: تصاميم احتياطية للمنتجات المميزة - بانتين (CSS - لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1789092963.html"
+ },
+ {
+  "order": 31,
+  "id": 1312062682,
+  "label": "المجلة: شريط «أقوى عروض القسم» - 39 عرض (يختفي تلقائياً بعد 5/12 - لا تحذفه)",
+  "visible": false,
+  "type": "bundle_component",
+  "code_file": null
+ },
+ {
+  "order": 32,
+  "id": 509100464,
+  "label": "المجلة: تنسيق شريط «أقوى عروض القسم» لما البطاقات قليلة (CSS - لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-509100464.html"
+ },
+ {
+  "order": 33,
+  "id": 525493175,
+  "label": "أبطال لوكس وكيو في + إخفاء المنتهي (فازلين 20/11 + قسم واو 24/11) + عنوان الغلاف «عروض الشتاء»",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-525493175.html"
+ },
+ {
+  "order": 34,
+  "id": 1602698242,
+  "label": "مخزن صور أبطال لوكس وكيو في (مخفي - لا تحذفه)",
+  "visible": false,
+  "type": "custom_component",
+  "code_file": null
+ },
+ {
+  "order": 35,
+  "id": 1144966795,
+  "label": "إخفاء الباكدج غير المتوفر في فرع العميل (CSS)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-1144966795.html"
+ },
+ {
+  "order": 36,
+  "id": 961324020,
+  "label": "المجلة: إخفاء قسم «اشترِ أكثر ووفّر» + إزالة تصنيفات العروض المنتهية 5/12 (لا تحذفه)",
+  "visible": true,
+  "type": "bundle_component",
+  "code_file": "landing/magazine-1029586759/component-961324020.html"
+ }
+]

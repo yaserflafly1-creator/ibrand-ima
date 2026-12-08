@@ -1,0 +1,37 @@
+<style>
+/* ===== توحيد عناوين سلايدرات المنتجات (ما عدا عروض مميزة) ===== */
+.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__title{align-items:flex-end;margin-bottom:14px}
+.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__title h2{position:relative;font-size:22px!important;font-weight:900!important;color:#202848!important;padding-bottom:9px;line-height:1.25}
+.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__title h2::after{content:"";position:absolute;bottom:0;right:0;width:38px;height:4px;border-radius:4px;background:linear-gradient(90deg,#ec699e,#ee2a67)}
+.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__display-all{background:#fde7ef;color:#ee2a67!important;font-weight:800;font-size:13px;border-radius:999px;padding:6px 14px;text-decoration:none;white-space:nowrap}
+.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__display-all:hover{background:#ee2a67;color:#fff!important}
+.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) custom-salla-product-card{border-radius:16px!important;overflow:hidden;box-shadow:0 1px 6px rgba(32,40,72,.06)}
+@media(max-width:767px){.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__title h2{font-size:18px!important}.s-block--best-offers:not(.ib-offers-anchor + .s-block--best-offers) .s-slider-block__display-all{font-size:12px;padding:5px 11px}}
+
+/* ===== أيقونات قسم خدماتنا ===== */
+[style*="e4f7f7"],[style*="fde8f0"],[style*="fff4d6"],[style*="e9edfc"]{color:transparent!important;font-size:0!important;background-repeat:no-repeat!important;background-position:center!important;background-size:46%!important}
+[style*="e4f7f7"] *,[style*="fde8f0"] *,[style*="fff4d6"] *,[style*="e9edfc"] *{opacity:0!important}
+[style*="e4f7f7"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2319b9b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 4h14v12H1z'/%3E%3Cpath d='M15 8h4l3 3v5h-7z'/%3E%3Ccircle cx='5.5' cy='18.5' r='2'/%3E%3Ccircle cx='18.5' cy='18.5' r='2'/%3E%3C/svg%3E")!important}
+[style*="fde8f0"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ec699e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9l1.5-5h15L21 9'/%3E%3Cpath d='M4 9v11h16V9'/%3E%3Cpath d='M9.5 20v-6h5v6'/%3E%3Cpath d='M3 9h18'/%3E%3C/svg%3E")!important}
+[style*="fff4d6"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e0a100' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='8' width='18' height='4'/%3E%3Cpath d='M12 8v13'/%3E%3Cpath d='M19 12v9H5v-9'/%3E%3Cpath d='M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5'/%3E%3C/svg%3E")!important}
+[style*="e9edfc"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23202848' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 16V8l-9-5-9 5v8l9 5 9-5z'/%3E%3Cpath d='M3.3 7L12 12l8.7-5'/%3E%3Cpath d='M12 22V12'/%3E%3C/svg%3E")!important}
+
+/* ===== شريط الثقة ===== */
+.ib-trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:20px;box-shadow:0 2px 12px rgba(32,40,72,.07);margin:26px 0;overflow:hidden}
+.ib-trust__i{display:flex;align-items:center;gap:12px;padding:18px 16px}
+.ib-trust__i+.ib-trust__i{border-inline-start:1px solid #eef0f5}
+.ib-trust__ic{flex:0 0 44px;height:44px;border-radius:50%;background:#e3f6f6;display:flex;align-items:center;justify-content:center}
+.ib-trust__ic svg{width:22px;height:22px;fill:none;stroke:#19b9b8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ib-trust__t{font-size:14px;font-weight:900;color:#202848;line-height:1.3}
+.ib-trust__s{font-size:12px;color:#6b7280;margin-top:2px}
+.ib-trust__s a{color:#ee2a67;font-weight:800;text-decoration:none;direction:ltr;unicode-bidi:embed}
+@media(max-width:767px){.ib-trust{grid-template-columns:1fr 1fr}.ib-trust__i{padding:14px 10px;gap:8px}.ib-trust__i+.ib-trust__i{border-inline-start:none}.ib-trust__i:nth-child(odd){border-inline-end:1px solid #eef0f5}.ib-trust__i:nth-child(-n+2){border-bottom:1px solid #eef0f5}.ib-trust__ic{flex-basis:36px;height:36px}.ib-trust__t{font-size:13px}.ib-trust__s{font-size:11px}}
+</style>
+<div class="container">
+<div class="ib-trust">
+  <div class="ib-trust__i"><div class="ib-trust__ic"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 5-5"/></svg></div><div><div class="ib-trust__t">منتجات أصلية 100%</div><div class="ib-trust__s">من مصادرها المعتمدة</div></div></div>
+  <div class="ib-trust__i"><div class="ib-trust__ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></div><div><div class="ib-trust__t">صيدلية مرخّصة</div><div class="ib-trust__s"><a href="https://ibrand.com.sa/ar/pages/lp1304367330/1927573594" style="color:inherit;font-weight:inherit;direction:rtl">53 فرع حول المملكة</a></div></div></div>
+  <div class="ib-trust__i"><div class="ib-trust__ic"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div><div class="ib-trust__t">دفع آمن</div><div class="ib-trust__s">معاملات مشفّرة ومحمية</div></div></div>
+  <div class="ib-trust__i"><div class="ib-trust__ic"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="5" height="6" rx="2"/><rect x="17" y="14" width="5" height="6" rx="2"/></svg></div><div><div class="ib-trust__t">مركز رعاية العملاء</div><div class="ib-trust__s"><a href="tel:920031211">920031211</a></div></div></div>
+</div>
+</div>

@@ -1,0 +1,24 @@
+.ib-center .enhanced-banners--wrapper {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  overflow: visible !important;
+  width: 100% !important;
+}
+.ib-center .new-banner-entry {
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* تبويب العروض بالنار */
+.global-tabs--item:has(>a[href*="c875118918"]){order:-1}
+.main-menu>li.root-level>a[href*="c875118918"],.global-tabs--item>a[href*="c875118918"]{display:inline-flex!important;align-items:center;gap:4px;background:linear-gradient(135deg,#ff7a3d 0%,#ee2a67 55%,#ec699e 100%)!important;color:#fff!important;border-radius:999px!important;padding:6px 14px 6px 16px!important;font-weight:800!important;box-shadow:0 4px 14px rgba(238,42,103,.35);animation:ibHotGlow 2.2s ease-in-out infinite;line-height:1.3}
+.main-menu>li.root-level>a[href*="c875118918"] *,.global-tabs--item>a[href*="c875118918"] *{color:#fff!important}
+.main-menu>li.root-level>a[href*="c875118918"]::before,.global-tabs--item>a[href*="c875118918"]::before{content:"\1F525";font-size:15px;display:inline-block;transform-origin:50% 90%;animation:ibFlame .9s ease-in-out infinite alternate}
+@keyframes ibFlame{0%{transform:scale(1) rotate(-6deg)}50%{transform:scale(1.15) rotate(4deg)}100%{transform:scale(.95) rotate(-2deg)}}
+@keyframes ibHotGlow{0%,100%{box-shadow:0 4px 14px rgba(238,42,103,.35)}50%{box-shadow:0 4px 22px rgba(255,122,61,.6)}}
+/* iBrand: العنوان الترويجي أحمر (بطاقات المنتجات + صفحة المنتج) */
+.s-product-card-promotion-title,
+.promotion-and-rating .promotion-title{
+  background-color:#e60023!important;
+  color:#fff!important;
+}

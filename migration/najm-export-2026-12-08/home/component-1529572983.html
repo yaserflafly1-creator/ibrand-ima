@@ -1,0 +1,34 @@
+<style>
+.ib-deals{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.ib-coupon{position:relative;display:flex;align-items:center;gap:14px;background:#fff;border:2px dashed #ec699e;border-radius:20px;padding:16px 18px;overflow:hidden}
+.ib-coupon::before,.ib-coupon::after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#f8f8f8;transform:translateY(-50%)}
+.ib-coupon::before{right:-15px}.ib-coupon::after{left:-15px}
+.ib-coupon__val{flex:0 0 auto;text-align:center;background:#fde7ef;border-radius:14px;padding:10px 12px;color:#ee2a67;font-weight:900;line-height:1.1}
+.ib-coupon__val b{display:block;font-size:30px}.ib-coupon__val small{font-size:12px;font-weight:700}
+.ib-coupon__body{flex:1;min-width:0}
+.ib-coupon__t{font-weight:900;font-size:16px;color:#202848}
+.ib-coupon__s{font-size:12px;color:#6b7280;margin:3px 0 8px}
+.ib-coupon__code{display:inline-flex;align-items:center;gap:8px;background:#202848;color:#fff;border:none;border-radius:10px;padding:7px 12px;font-weight:800;font-size:14px;letter-spacing:1px;cursor:pointer;font-family:inherit}
+.ib-coupon__code span{font-size:11px;font-weight:600;opacity:.8;letter-spacing:0}
+.ib-sale{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:20px;padding:16px 20px;background:linear-gradient(135deg,#ee2a67 0%,#ec699e 60%,#f9a8c6 100%);color:#fff;text-decoration:none;box-shadow:0 6px 18px rgba(238,42,103,.25)}
+.ib-sale__t{font-size:20px;font-weight:900;line-height:1.2}
+.ib-sale__s{font-size:13px;opacity:.95;margin-top:4px}
+.ib-sale__btn{flex:0 0 auto;background:#fff;color:#ee2a67;font-weight:900;font-size:14px;border-radius:999px;padding:9px 16px;white-space:nowrap}
+@media(max-width:767px){.ib-deals{grid-template-columns:1fr;gap:10px}.ib-coupon{padding:12px 14px}.ib-coupon__val b{font-size:26px}.ib-sale{padding:14px 16px}.ib-sale__t{font-size:18px}}
+</style>
+<div class="container">
+<div class="ib-deals">
+  <div class="ib-coupon">
+    <div class="ib-coupon__val"><b>5%</b><small>خصم</small></div>
+    <div class="ib-coupon__body">
+      <div class="ib-coupon__t">كود الترحيب</div>
+      <div class="ib-coupon__s">استخدمه عند الدفع — ساري حتى 31 ديسمبر 2026</div>
+      <button class="ib-coupon__code" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('WELCOME');this.querySelector('span').textContent='تم النسخ'">WELCOME <span>انسخ الكود</span></button>
+    </div>
+  </div>
+  <a class="ib-sale" href="https://ibrand.com.sa/offers">
+    <div><div class="ib-sale__t">تخفيضات مباشرة</div><div class="ib-sale__s">أسعار مخفضة لفترة محدودة على منتجات مختارة</div></div>
+    <span class="ib-sale__btn">تسوّق الآن ←</span>
+  </a>
+</div>
+</div>

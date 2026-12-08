@@ -1,0 +1,30 @@
+<style>
+.ib-bar{position:relative;overflow:hidden;background:#202848;color:#fff;border-radius:14px;margin:10px 0 4px;padding:9px 0;font-size:13px;font-weight:700;white-space:nowrap}
+.ib-bar::before,.ib-bar::after{content:"";position:absolute;top:0;bottom:0;width:40px;z-index:2}
+.ib-bar::before{right:0;background:linear-gradient(to left,#202848,transparent)}
+.ib-bar::after{left:0;background:linear-gradient(to right,#202848,transparent)}
+.ib-bar__track{display:inline-flex;gap:0;animation:ibMarq 28s linear infinite}
+.ib-bar:hover .ib-bar__track{animation-play-state:paused}
+.ib-bar__item{display:inline-flex;align-items:center;gap:8px;padding:0 22px}
+.ib-bar__item b{color:#ffd166;font-weight:900}
+.ib-bar__item i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#ec699e;margin-inline-start:22px}
+a.ib-bar__item{color:#fff!important;text-decoration:none!important}
+a.ib-bar__item b{text-decoration:underline;text-underline-offset:3px}
+@keyframes ibMarq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@media(max-width:767px){.ib-bar{font-size:12px;padding:8px 0;border-radius:12px}.ib-bar__track{animation-duration:20s}}
+@media(prefers-reduced-motion:reduce){.ib-bar__track{animation:none}}
+</style>
+<div class="container">
+<div class="ib-bar"><div class="ib-bar__track">
+<span class="ib-bar__item">توصيل مجاني للطلبات فوق <b>100 ريال</b><i></i></span>
+<span class="ib-bar__item">كود <b>WELCOME</b> خصم 5% على طلبك<i></i></span>
+<a class="ib-bar__item" href="https://ibrand.com.sa/ar/pages/lp1304367330/1927573594">استلم طلبك من <b>53 فرع</b> حول المملكة<i></i></a>
+<span class="ib-bar__item">اكسب <b>2 نقطة</b> مع كل ريال<i></i></span>
+<span class="ib-bar__item">توصيل في نفس اليوم داخل مدن فروعنا<i></i></span>
+<span class="ib-bar__item">توصيل مجاني للطلبات فوق <b>100 ريال</b><i></i></span>
+<span class="ib-bar__item">كود <b>WELCOME</b> خصم 5% على طلبك<i></i></span>
+<a class="ib-bar__item" href="https://ibrand.com.sa/ar/pages/lp1304367330/1927573594">استلم طلبك من <b>53 فرع</b> حول المملكة<i></i></a>
+<span class="ib-bar__item">اكسب <b>2 نقطة</b> مع كل ريال<i></i></span>
+<span class="ib-bar__item">توصيل في نفس اليوم داخل مدن فروعنا<i></i></span>
+</div></div>
+</div>
