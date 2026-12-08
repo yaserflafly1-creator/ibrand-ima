@@ -21,3 +21,27 @@ Store-wide scripts live at the repo root and are loaded pinned to a commit:
 
 Not included: code of hidden homepage/landing components (still stored in Salla, hidden not deleted), and scripts that belong to
 other projects (smart search widget, complement app, 3D pharmacy).
+
+## Stories and routine packages for the new single-page theme
+
+Two files, pinned to commit `18e93a270bc1108f1a244877d1182628566b359f`:
+
+- `https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@18e93a270bc1108f1a244877d1182628566b359f/stories/stories.js`
+- `https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@18e93a270bc1108f1a244877d1182628566b359f/pkg/packages.js`
+
+```js
+// inside a React component, after the script has loaded
+useEffect(() => {
+  const off = window.ibStories.mount(ref.current);          // or window.ibPkg.mount(ref.current)
+  return off;                                               // cleanup: removes DOM, <body> overlays, listeners, timers
+}, []);
+```
+
+- `mount(el, {history:true})` is optional: for stories it lets the back button close the viewer (history.pushState); for packages it keeps the `#pkg-<key>` deep link (history.replaceState, existing state preserved). Off by default when the theme calls `mount(el)`.
+- Calling `mount` again on the same element returns the same cleanup. `unmount(el)` does the same as the returned function.
+- Packages are one instance at a time: mounting on a second element unmounts the first.
+- Fallback without calling mount: an element with id `ib-stories` / `ib-pkg-mount` is mounted on load and re-mounted after page changes
+  (`salla.event.on('route::changed')`, `popstate`, wrapped `history.pushState/replaceState`; once per URL; waits up to 4 s for the element).
+- No dependency on `body.index`, `[component-name="html-content"]` or any theme class. Uses `salla.api.product.fetch`, `salla.cart.addItem` and `<i class="sicon-sar">`.
+- Package data (names, product ids, end dates) is duplicated: the R array in `pkg/packages.js` and the Najm homepage/magazine components. Until the move, a change must be made in both.
+- Tested locally with a mocked Salla SDK and simulated navigation only. Not tested on the new theme.
