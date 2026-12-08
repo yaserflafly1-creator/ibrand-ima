@@ -8,6 +8,7 @@ taken from the live pages. Purpose: reference for the move to a custom Twilight 
 | `theme/custom.js` | Theme "Custom JS" field (105 lines) | `cdn.assets.salla.network/themes/customization/1972477543/2087831307/436370029.js` |
 | `theme/custom.css` | Theme "Custom CSS" field | same path, `.css` |
 | `home/_components.json` | All 118 homepage components: order, id, editor label, visible/hidden, type | Salla design API |
+| `home/ready-components.md` / `.json` / `.csv` | Content of the 59 visible ready-made (non-HTML) homepage components: order, device (mobile/desktop/both), images, links, product-slider sources | live homepage |
 | `home/component-<id>.html` | Code of the 29 visible "HTML content" components on the homepage | live homepage |
 | `landing/landing-custom.js` | Custom JS of the landing pages (restore loader) | `.../customization/1972477543/lp/<page_id>.js` |
 | `landing/magazine-1029586759/` | Offers magazine: 15 visible HTML components + `_components.json` (37 components) | live page |

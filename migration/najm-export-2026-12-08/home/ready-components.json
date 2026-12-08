@@ -1,0 +1,1748 @@
+[
+ {
+  "order": 8,
+  "visible_order": 6,
+  "id": 1242339294,
+  "label": "السلايدر الرئيسي - جوال (شِلت منه بنرات الجمعة البيضاء 6/12)",
+  "type": "صور متحركة (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "autoplay": true,
+   "pagination": "true",
+   "slider_type": "fullwidth"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/0eab7eb8-9000-42eb-aced-8668c24bc3f2-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1151310749",
+    "text": null
+   },
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/d37096b7-bf7d-492e-82be-4fce9c78321a-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1078991742",
+    "text": null
+   },
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/2edfdc41-7df4-4016-9396-70afb3a1bd47-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1893357226",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 10,
+  "visible_order": 8,
+  "id": 770875637,
+  "label": "أيقونات التصنيفات - جوال",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "5",
+   "columns_desktop": "12",
+   "custom_class": "ib-icons"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/e762a7b0-194a-402f-a25f-f22cfef3c43f.webp",
+    "link": "https://ibrand.com.sa/ar/-/c26418371",
+    "text": "عنايه بالبشره",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/60ca0ab1-9fa5-4878-8a9a-28f2dd360e68.webp",
+    "link": "https://ibrand.com.sa/ar/-/c991789748",
+    "text": "عنايه بالرجل",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/5521c2ad-a77e-4f99-aef3-525cfb262c40.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2050932461",
+    "text": "عنايه بالشعر",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/991ccc37-088e-4110-b8a1-b9ed0cc2272d.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1765237675",
+    "text": "عنايه بالفم",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/2cc6a511-8d0b-4196-b153-464d8b97a785.webp",
+    "link": "https://ibrand.com.sa/ar/-/c351969717",
+    "text": "عنايه بالمرأه",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/512f895b-d0a9-4b4c-89f8-f32272cb8b7e.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1490807768",
+    "text": "فيتامينات",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d58c8a7e-a2c6-4734-b3d3-c577f073a3af.webp",
+    "link": "https://ibrand.com.sa/ar/-/c775113906",
+    "text": "مزيل عرق",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/5b462b6c-ae91-4d9c-8673-81efa6227ab8.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2012186575",
+    "text": "حفائظ اطفال",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/ed9ccc8f-e970-4b05-8f74-16c84663f3c6.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1102358216",
+    "text": "تغذيه اطفال",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/6505f2f0-338d-423d-8d46-53e58db08758.webp",
+    "link": "https://ibrand.com.sa/ar/-/c461432214",
+    "text": "اجهزة الصحة",
+    "shape": "دائرة"
+   }
+  ]
+ },
+ {
+  "order": 12,
+  "visible_order": 9,
+  "id": 669628127,
+  "label": "السلايدر الرئيسي - كمبيوتر (شِلت منه بنرات الجمعة البيضاء 6/12)",
+  "type": "صور متحركة (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "autoplay": true,
+   "pagination": "true",
+   "slider_type": "fullwidth"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/a0b6ecf5-5d2e-4586-9ffb-66c05b50362f-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1151310749",
+    "text": null
+   },
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/0f198782-3433-43be-b93c-501677c5a8f2-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1078991742",
+    "text": null
+   },
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/4ef4b5b7-9792-479e-bc96-47f3b456194c-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1893357226",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 13,
+  "visible_order": 10,
+  "id": 1343586804,
+  "label": "أيقونات التصنيفات - كمبيوتر",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "9",
+   "columns_desktop": "12",
+   "custom_class": "ib-icons"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/e762a7b0-194a-402f-a25f-f22cfef3c43f.webp",
+    "link": "https://ibrand.com.sa/ar/-/c26418371",
+    "text": "العناية بالبشرة",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/60ca0ab1-9fa5-4878-8a9a-28f2dd360e68.webp",
+    "link": "https://ibrand.com.sa/ar/-/c991789748",
+    "text": "العناية بالرجل",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/5521c2ad-a77e-4f99-aef3-525cfb262c40.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2050932461",
+    "text": "العناية بالشعر",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/991ccc37-088e-4110-b8a1-b9ed0cc2272d.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1765237675",
+    "text": "العناية بالفم",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/2cc6a511-8d0b-4196-b153-464d8b97a785.webp",
+    "link": "https://ibrand.com.sa/ar/-/c351969717",
+    "text": "العناية بالمرأة",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/512f895b-d0a9-4b4c-89f8-f32272cb8b7e.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1490807768",
+    "text": "الفيتامينات",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d58c8a7e-a2c6-4734-b3d3-c577f073a3af.webp",
+    "link": "https://ibrand.com.sa/ar/-/c775113906",
+    "text": "مزيلات العرق",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/9b05d3f3-9306-45a7-acf6-9c74afecda9d.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2113368549",
+    "text": "المكياج",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/5b462b6c-ae91-4d9c-8673-81efa6227ab8.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2012186575",
+    "text": "حفائض أطفال",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/ed9ccc8f-e970-4b05-8f74-16c84663f3c6.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1102358216",
+    "text": "غذاء الطفل",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/75b5d7df-b10b-4da5-9bc8-5115732535bf.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1237042837",
+    "text": "أجهزة",
+    "shape": "دائرة"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/027e68c7-0ed1-454f-95d5-f71969bbe74f.webp",
+    "link": "https://ibrand.com.sa/ar/-/c878276543",
+    "text": "ترندات",
+    "shape": "دائرة"
+   }
+  ]
+ },
+ {
+  "order": 41,
+  "visible_order": 18,
+  "id": 1590469896,
+  "label": "الأكثر مبيعاً",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "الأكثر مبيعاً",
+   "subtitle": null,
+   "source": "sales",
+   "source_value": "[]",
+   "limit": "12",
+   "display_all_url": "https://ibrand.com.sa/ar/most-Sales-products",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 43,
+  "visible_order": 20,
+  "id": 993767382,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "type": "صور متحركة (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "autoplay": true,
+   "pagination": "false",
+   "slider_type": "fullwidth"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/035fcdbd-8334-40b3-8cf0-959675fb3f61-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1260134214",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 44,
+  "visible_order": 21,
+  "id": 818547921,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "type": "صور متحركة (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "autoplay": true,
+   "pagination": "false",
+   "slider_type": "fullwidth"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/other/1972477543/3a052655-69ab-46c1-91cd-7d18d0583f0b-original.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1260134214",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 46,
+  "visible_order": 23,
+  "id": 1133845472,
+  "label": "منتجات متحركة",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "وصل حديثاً",
+   "subtitle": null,
+   "source": "selected",
+   "source_value": "[1151310749,347907808,158751174,2036593996,1855589700,232056435,1078991742]",
+   "limit": "7",
+   "display_all_url": null,
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 48,
+  "visible_order": 25,
+  "id": 1409607112,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "type": "صور متحركة (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "autoplay": true,
+   "pagination": "false",
+   "slider_type": "fullwidth"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/63ae5d4b-4580-441c-8fb6-f982dcbace71_1290x575.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1032968798",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 49,
+  "visible_order": 26,
+  "id": 1584765133,
+  "label": "صور متحركة (محسنة) ( نجم )",
+  "type": "صور متحركة (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "autoplay": true,
+   "pagination": "false",
+   "slider_type": "fullwidth"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/0be79a74-44d5-46b5-bc81-6eec2e74a007_1440x375.webp",
+    "link": "https://ibrand.com.sa/ar/-/p1032968798",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 50,
+  "visible_order": 27,
+  "id": 2145374198,
+  "label": "منتجات مميزة",
+  "type": "منتجات مميزة",
+  "najm_slug": "featured_products",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "tabs": [
+    "العناية بالبشرة",
+    "أحدث المنتجات",
+    "الأكثر مبيعا",
+    "منتجات مختارة"
+   ],
+   "products": [
+    {
+     "tag": "salla-products-slider",
+     "source": "categories",
+     "source_value": "[849624481]",
+     "limit": "8",
+     "display_all_url": null
+    },
+    {
+     "tag": "salla-products-slider",
+     "source": "selected",
+     "source_value": "[1714572622,1525561077,44109971,1162732161,711260857,1020632510,1661959869,1970803122]",
+     "limit": "8",
+     "display_all_url": null
+    },
+    {
+     "tag": "salla-products-slider",
+     "source": "selected",
+     "source_value": "[1012406569,204335672,278321967,396663321,370092566,1417532588,1705172431,1447172634]",
+     "limit": "8",
+     "display_all_url": null
+    },
+    {
+     "tag": "salla-products-slider",
+     "source": "categories",
+     "source_value": "[878276543]",
+     "limit": "8",
+     "display_all_url": null
+    }
+   ]
+  },
+  "items": []
+ },
+ {
+  "order": 51,
+  "visible_order": 28,
+  "id": 851598019,
+  "label": "الكورية ديسكتوب - نسخة - نسخة",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/6139ccc9-cc8f-4296-8009-12cc1e17b767.webp",
+    "link": "https://ibrand.com.sa/ar/-/c355923751",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 52,
+  "visible_order": 29,
+  "id": 212826572,
+  "label": "الكورية موبايل - نسخة",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/e7481c0a-3442-41df-838b-e30f904ad0d4.webp",
+    "link": "https://ibrand.com.sa/ar/-/c355923751",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 53,
+  "visible_order": 30,
+  "id": 1625635778,
+  "label": "منتجات الكورية",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "المنتجات الكورية",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[355923751]",
+   "limit": "12",
+   "display_all_url": "https://ibrand.com.sa/ar/category/RPplnD",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 54,
+  "visible_order": 31,
+  "id": 641212692,
+  "label": "منتجات قد تعجبك (عشوائي)",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "منتجات قد تعجبك",
+   "subtitle": null,
+   "source": "selected",
+   "source_value": "[2140788141,649105577,400590322,461688346,2100042523,240465929,1684743713,1391439990,1014302445,1838062503,486328811,2118315345]",
+   "limit": "12",
+   "display_all_url": null,
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 56,
+  "visible_order": 33,
+  "id": 1863194008,
+  "label": "العناية بالأم والطفل ديسكتوب",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/13c8521b-b06f-4a48-a75e-12a6be96f8ea.webp",
+    "link": "https://ibrand.com.sa/ar/-/c745675715",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 57,
+  "visible_order": 34,
+  "id": 461442544,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/f33027b9-c2dc-4531-88be-d92ceeef0e66.webp",
+    "link": "https://ibrand.com.sa/ar/-/c745675715",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 58,
+  "visible_order": 35,
+  "id": 105865963,
+  "label": "بنر مزدوج اطفال ديسكتوب",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d72d1997-ee05-499f-a430-750de8f855b5.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2085088466",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/96f75c7a-5c3d-47a6-8f9a-9e4f1ec628c4.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1027847641",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/07b20852-c76d-4be8-be92-eb3d2daa6d13.webp",
+    "link": "https://ibrand.com.sa/ar/-/c995007085",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/020a4ef4-cbd4-4dc0-ac4b-c7a55ed4ecfd.webp",
+    "link": "https://ibrand.com.sa/ar/-/c328320457",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 59,
+  "visible_order": 36,
+  "id": 1970154737,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d0ec3182-e0d0-4cf2-8c4e-ad711d75e7ce.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2085088466",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d0dd897e-4b96-4a31-a234-c0f571e44793.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1027847641",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/e9be681a-8bd9-47a8-b57b-177e5b14c0be.webp",
+    "link": "https://ibrand.com.sa/ar/-/c995007085",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/88ee686a-e90e-4af7-91ba-c6d576ef5239.webp",
+    "link": "https://ibrand.com.sa/ar/-/c328320457",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 60,
+  "visible_order": 37,
+  "id": 914067940,
+  "label": "منتجات متحركة",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "منتجات العناية بالطفل",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[1917820448]",
+   "limit": "20",
+   "display_all_url": "https://ibrand.com.sa/ar/category/EjRAG",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 62,
+  "visible_order": 39,
+  "id": 954938521,
+  "label": "بنر الغسول ديسكتوب",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/7b583cf6-6b58-4932-a218-8218245460a2.webp",
+    "link": "https://ibrand.com.sa/ar/-/c804049477",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 63,
+  "visible_order": 40,
+  "id": 1196116978,
+  "label": "بنر الغسول موبايل",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d1140951-56a7-4108-9f76-4594c95b7e94.webp",
+    "link": "https://ibrand.com.sa/ar/-/c804049477",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 64,
+  "visible_order": 41,
+  "id": 179327898,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/79330fac-d900-4fec-ad73-db2f9e1acd56.webp",
+    "link": "https://ibrand.com.sa/ar/-/c568059823",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/5140831b-a837-4501-9373-6c69eff4b7b3.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1159057574",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 65,
+  "visible_order": 42,
+  "id": 286288627,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/e87b51fc-5b1d-4b85-b315-d79d068261d7.webp",
+    "link": "https://ibrand.com.sa/ar/-/c568059823",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/48315358-dd4e-4b32-9e4d-0d46f3b55b21.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1159057574",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 66,
+  "visible_order": 43,
+  "id": 1688040091,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "3",
+   "columns_desktop": "3",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/2b045e2a-5f6c-4421-b47f-f37317890ad3.webp",
+    "link": "https://ibrand.com.sa/ar/-/c849624481",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/019847f5-b48d-46fe-b19e-0456d131eef9.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1375082328",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/49b047d3-bded-4774-9e69-8e5b4c7df47b.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2113368549",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 67,
+  "visible_order": 44,
+  "id": 1660848636,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "3",
+   "columns_desktop": "3",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/a1bd2dc9-5a1a-457c-99ae-35ce38bb2d9c.webp",
+    "link": "https://ibrand.com.sa/ar/-/c849624481",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/cdf69d1a-680a-4967-83b2-1eea2fde2d94.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1375082328",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/24b87d4a-2918-4c6a-818a-6ed4bd4abf50.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2113368549",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 68,
+  "visible_order": 45,
+  "id": 1828112366,
+  "label": "منتجات العناية بالبشرة",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "منتجات العناية بالبشرة",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[568059823]",
+   "limit": "12",
+   "display_all_url": "https://ibrand.com.sa/ar/category/AEagy",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 69,
+  "visible_order": 46,
+  "id": 1879392277,
+  "label": "الأعلى تقييماً",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "الأعلى تقييماً من عملائنا",
+   "subtitle": null,
+   "source": "top-rated",
+   "source_value": "[]",
+   "limit": "12",
+   "display_all_url": null,
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 71,
+  "visible_order": 48,
+  "id": 4239589,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/2bbfa6a2-3404-41c5-a9f5-233c8d0131b8.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2050932461",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 72,
+  "visible_order": 49,
+  "id": 1021028605,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/5e5036b3-6356-434f-97be-4500436f2a81.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2050932461",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 73,
+  "visible_order": 50,
+  "id": 1378738150,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/b5940097-01fe-4427-a83d-968f5443121c.webp",
+    "link": "https://ibrand.com.sa/ar/-/c43385840",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/38169dfd-700e-4ba0-aed2-b4ce98b6dfe1.webp",
+    "link": "https://ibrand.com.sa/ar/-/c150346441",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/0856116f-da55-4e4e-b043-0f4b0e0a5e25.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1241747452",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/befbe02b-f5b2-46f1-a237-ef1821ae749c.webp",
+    "link": "https://ibrand.com.sa/ar/-/c579032755",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 74,
+  "visible_order": 51,
+  "id": 245413886,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/2fde78a8-9647-48e6-8749-a348cf14eb31.webp",
+    "link": "https://ibrand.com.sa/ar/-/c43385840",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/a70cd242-8716-419f-a08a-835e2cd5f8ec.webp",
+    "link": "https://ibrand.com.sa/ar/-/c150346441",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/0c792777-1e18-4f00-82d7-ba33fc86641a.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1241747452",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/0965a09e-ddb5-4808-b6fb-ee52edaf6ab9.webp",
+    "link": "https://ibrand.com.sa/ar/-/c579032755",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 75,
+  "visible_order": 52,
+  "id": 1054074607,
+  "label": "منتجات العناية بالشعر",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "منتجات العناية بالشعر",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[2050932461,1767667947,1726793206,43385840,1241747452,958482938,742454208,1100652237,579032755]",
+   "limit": "12",
+   "display_all_url": "https://ibrand.com.sa/ar/category/WeVPn",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 76,
+  "visible_order": 53,
+  "id": 682214409,
+  "label": "حلول تساقط الشعر",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "حلول تساقط الشعر",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[81393789]",
+   "limit": "16",
+   "display_all_url": "https://ibrand.com.sa/ar/category/ydeeEx",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 77,
+  "visible_order": 54,
+  "id": 1800855239,
+  "label": "عنوان مع أيقونة",
+  "type": "عنوان مع أيقونة",
+  "najm_slug": "custom_component",
+  "device": "الاثنان",
+  "id_matched_by": "sequence",
+  "settings": {
+   "button_text": "عرض الكل"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/c4a8a40c-6c3a-4acd-8ac0-ad0f5c7d22ec.gif",
+    "link": "https://ibrand.com.sa/ar/-/c1241747452",
+    "text": "أفضل صبغات الشعر"
+   }
+  ]
+ },
+ {
+  "order": 78,
+  "visible_order": 55,
+  "id": 428457926,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "4",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/ce78d79e-7a2a-44d0-a83a-c544de1be7a9.webp",
+    "link": "https://ibrand.com.sa/ar/-/brand-991967148",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 79,
+  "visible_order": 56,
+  "id": 1161035200,
+  "label": "عنوان مع أيقونة",
+  "type": "عنوان مع أيقونة",
+  "najm_slug": "custom_component",
+  "device": "الاثنان",
+  "id_matched_by": "sequence",
+  "settings": {
+   "button_text": "عرض الكل"
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/b374f1e4-47a4-48eb-999e-705b39ecffed.gif",
+    "link": "https://ibrand.com.sa/ar/-/c1241747452",
+    "text": "أفضل العدسات"
+   }
+  ]
+ },
+ {
+  "order": 80,
+  "visible_order": 57,
+  "id": 387456193,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "4",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/4474ea39-b35c-4ebf-9372-cc531e044630.webp",
+    "link": "https://ibrand.com.sa/ar/-/brand-960717375",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/c8cb9a23-5034-4ee0-949a-f9598cdbbe95.webp",
+    "link": "https://ibrand.com.sa/ar/-/brand-1775237178",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d49da276-6730-411d-9e17-07b7d4f975c3.webp",
+    "link": "https://ibrand.com.sa/ar/-/brand-785105153",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/11b6295d-f1c4-4e1f-94a3-5285ebd0a11e.webp",
+    "link": "https://ibrand.com.sa/ar/-/brand-536346766",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 82,
+  "visible_order": 59,
+  "id": 738918119,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/2673113c-a7dc-4397-a53c-19949571e023.webp",
+    "link": "https://ibrand.com.sa/ar/-/c527058090",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 83,
+  "visible_order": 60,
+  "id": 1485690623,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/a38bef09-f9fc-4c70-91e8-bca74fe41891.webp",
+    "link": "https://ibrand.com.sa/ar/-/c527058090",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 84,
+  "visible_order": 61,
+  "id": 2044141024,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/beb21afc-1e13-4bdf-8430-827d1ef30d27.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1131796415",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/4f9e79cc-129b-453c-ae1a-29b01f5f103f.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1866405305",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 85,
+  "visible_order": 62,
+  "id": 711652856,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/f9d1ad3d-6d19-4b1d-b848-3ae0fba3a101.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1131796415",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/515fc57d-7e23-462c-9b87-ffd7062681b9.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1866405305",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 86,
+  "visible_order": 63,
+  "id": 1270627553,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d5ea2544-48bc-4d46-baf7-8150fa560616.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1765237675",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/e1ee1eb6-ad20-4557-9ee5-aac4d56760d2.webp",
+    "link": "https://ibrand.com.sa/ar/-/c775113906",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 87,
+  "visible_order": 64,
+  "id": 70718713,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/dd2d64ba-8cac-4c8a-9633-115ed90e396f.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1765237675",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/91420675-81ae-4bac-87cf-c4633521c88b.webp",
+    "link": "https://ibrand.com.sa/ar/-/c775113906",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 88,
+  "visible_order": 65,
+  "id": 630807522,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "3",
+   "columns_desktop": "3",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/708c179e-4396-403f-9377-9ec7fa611bc7.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1441172156",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/30025a07-d0cc-4b36-99b5-5ff7f1459e83.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2080952215",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/f4471eb9-1414-4cdb-8418-6c93295f5708.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1521886346",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 89,
+  "visible_order": 66,
+  "id": 1444688890,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "3",
+   "columns_desktop": "3",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/a605e0ac-650a-4f86-8a18-8fb25d37e338.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1441172156",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/377df2bf-e9f7-4e54-a02a-2cfc527972e0.webp",
+    "link": "https://ibrand.com.sa/ar/-/c2080952215",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/d1c7fb57-71db-429f-8462-9305a04ac238.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1521886346",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 90,
+  "visible_order": 67,
+  "id": 146277864,
+  "label": "منتجات متحركة",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "منتجات العناية اليومية",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[254901636]",
+   "limit": "20",
+   "display_all_url": "https://ibrand.com.sa/ar/category/dPlYBo",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 91,
+  "visible_order": 68,
+  "id": 1414726155,
+  "label": "مزيلات العرق الأكثر طلباً",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "مزيلات العرق الأكثر طلباً",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[775113906]",
+   "limit": "16",
+   "display_all_url": "https://ibrand.com.sa/ar/category/KvGeb",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 93,
+  "visible_order": 70,
+  "id": 2003204835,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/36ccd9a8-db5a-47da-bc17-71766d076f14.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1237042837",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 94,
+  "visible_order": 71,
+  "id": 603542267,
+  "label": "بنر عريض محسن ( نجم )",
+  "type": "بنر عريض محسن",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "sequence",
+  "settings": {},
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/9abdd1bc-65b6-468e-adc9-b196cd3e7428.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1237042837",
+    "text": null
+   }
+  ]
+ },
+ {
+  "order": 95,
+  "visible_order": 72,
+  "id": 1095539180,
+  "label": "بنر الفيتامينات مزدوج ديسكتوب",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/384eae6f-c156-47eb-a820-f16b22245555.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1490807768",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/1b1f57b4-a3ba-4001-9eee-65946758344f.webp",
+    "link": "https://ibrand.com.sa/ar/-/c888932784",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 96,
+  "visible_order": 73,
+  "id": 2110157252,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "2",
+   "columns_desktop": "2",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/290e4304-b09a-49d2-b0d4-43133b70c9ff.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1490807768",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/61637eed-c77b-4256-a6ed-103cfbd543b4.webp",
+    "link": "https://ibrand.com.sa/ar/-/c888932784",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 97,
+  "visible_order": 74,
+  "id": 321501421,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "كمبيوتر",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "3",
+   "columns_desktop": "3",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/0128b63e-432c-4048-aafa-7eb4e68d1aa4.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1196041104",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/dfddcd56-5b1b-4801-82e5-4a1626547a66.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1020952723",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/19f384fe-bcf6-4002-9de9-c167e2e99f24.webp",
+    "link": "https://ibrand.com.sa/ar/-/c286737041",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 98,
+  "visible_order": 75,
+  "id": 1336709317,
+  "label": "صور/بنرات (محسنة) ( نجم )",
+  "type": "صور/بنرات (محسنة)",
+  "najm_slug": "custom_component",
+  "device": "جوال",
+  "id_matched_by": "component-id",
+  "settings": {
+   "columns_mobile": "3",
+   "columns_desktop": "3",
+   "custom_class": null
+  },
+  "items": [
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/7d981689-2d05-41da-a878-c57017a613f9.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1196041104",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/9b6fcbbc-c9b8-48cc-bc24-98054f9b31cd.webp",
+    "link": "https://ibrand.com.sa/ar/-/c1020952723",
+    "text": null,
+    "shape": "مستطيل"
+   },
+   {
+    "image": "https://cdn.files.salla.network/homepage/1972477543/587c21d9-677d-464f-8a38-e02e51cd96e2.webp",
+    "link": "https://ibrand.com.sa/ar/-/c286737041",
+    "text": null,
+    "shape": "مستطيل"
+   }
+  ]
+ },
+ {
+  "order": 99,
+  "visible_order": 76,
+  "id": 1518675177,
+  "label": "منتجات متحركة",
+  "type": "منتجات متحركة",
+  "najm_slug": "products_slider",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "المكملات الغذائية",
+   "subtitle": null,
+   "source": "categories",
+   "source_value": "[1490807768,76360154,1449806043,540497700,1914467877,1341822246,432518183,1806488352,1166668321,391516450,888932784]",
+   "limit": "32",
+   "display_all_url": "https://ibrand.com.sa/ar/category/GwojE",
+   "autoplay": true
+  },
+  "items": []
+ },
+ {
+  "order": 106,
+  "visible_order": 81,
+  "id": 676505550,
+  "label": "خدماتنا",
+  "type": "خدماتنا",
+  "najm_slug": "bundle_component",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "services": [
+    {
+     "icon": "⭐",
+     "title": "توصيل سريع في نفس اليوم",
+     "description": "استمتع بخدمة توصيل الطلبات في نفس يوم الطلب في المدن التي تتواجد فيها فروعنا، لضمان وصول مشترياتك بسرعة وراحة تامة. للمناطق الأخرى خارج تغطية الفروع، نوفر الشحن عبر أرامكس.",
+     "background_color": "#e4f7f7"
+    },
+    {
+     "icon": "⭐",
+     "title": "استلام من الفروع (54 فرع حول المملكة)",
+     "description": "يمكنك استلام مشترياتك من أي من فروعنا ال؀54 المنتشرة في جميع أنحاء المملكة، لتسهيل الوصول للمنتجات وفقًا لموقعك المفضل.",
+     "background_color": "#fde8f0"
+    },
+    {
+     "icon": "⭐",
+     "title": "نقاط ولاء يتم استبدالها بمكافآت",
+     "description": "اجمع نقاط الولاء مع كل عملية شراء واستبدلها لاحقًا بمكافآت رائعة، لتجربة تسوق أكثر قيمة ومكافأة على ولائك.",
+     "background_color": "#fff4d6"
+    },
+    {
+     "icon": "⭐",
+     "title": "توصيل مجاني للطلبات فوق 100 ريال",
+     "description": "استفد بخدمة التوصيل المجاني عند طلب مشتريات بقيمة 100 ريال فأكثر، لتجربة تسوق أكثر راحة وتوفيرًا، أينما كنت داخل المملكة ضمن تغطية الفروع أو عبر الشحن.",
+     "background_color": "#e9edfc"
+    }
+   ],
+   "versions": null,
+   "custom_css": "",
+   "enable_shadow": true,
+   "section_title": "خدماتنا المميزة لتجربة تسوق استثنائية",
+   "section_subtitle": "استمتع بتجربة تسوق سلسة ومريحة مع خدمات اي براند: توصيل سريع في نفس اليوم، استلام مرن من أي من فروعنا الـ54 المنتشرة حول المملكة، وجمع نقاط الولاء لاستبدالها بمكافآت قيمة. كل ما تحتاجه لتسوق ذكي وسهل بين يديك.",
+   "channel_visibility": null
+  },
+  "items": []
+ },
+ {
+  "order": 107,
+  "visible_order": 82,
+  "id": 1235545847,
+  "label": "الماركات التجارية",
+  "type": "الماركات التجارية",
+  "najm_slug": "custom_component",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "تسوّق حسب الماركة",
+   "display_all_url": "https://ibrand.com.sa/ar/brands"
+  },
+  "items": [
+   {
+    "image": "https://cdn.salla.sa/yKErG/AUFvVnmtkz7wwm8BpeTrCvx9xQMuz1z8pWabiKdW.png",
+    "link": "https://ibrand.com.sa/ar/huggies/brand-301234858",
+    "text": "هجيز"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/KoiV7pRkWd5QDbsqishOR1ni7qEG95K7pblzsjPr.png",
+    "link": "https://ibrand.com.sa/ar/purepair/brand-150258962",
+    "text": "بيوريبير"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/hjGPFKfQTYhzzys2KSMFsCd77KcBwMNIht73ifK7.png",
+    "link": "https://ibrand.com.sa/ar/derma-bella/brand-2095938260",
+    "text": "ديرما بيلا"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/EuI8lGJ9kMX9z5tEYoist5d9y7qRhTKPrcZulAkC.png",
+    "link": "https://ibrand.com.sa/ar/lux/brand-1442758714",
+    "text": "لوكس"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/9Y89CmPtP7LbOaacZMhj3xAd1fu0TQ3nK6O1XPff.png",
+    "link": "https://ibrand.com.sa/ar/lifebuoy/brand-1799419683",
+    "text": "لايفبوي"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/qEtPuwopvtwzw1qyHEaBDxG4XFuz921ZXh6L6CfN.png",
+    "link": "https://ibrand.com.sa/ar/vichy/brand-1542352328",
+    "text": "فيشي"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/PU8Ph5yZobKGvZSjpuTqKHlwTiYjOYyWzuJIG2as.png",
+    "link": "https://ibrand.com.sa/ar/anastasia-beverly-hills/brand-1775237178",
+    "text": "أنستازيا"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/6R7RWQTdwriXyRDXNqnGo8d2jX3XGK51Htabo4Kq.jpg",
+    "link": "https://ibrand.com.sa/ar/pampers/brand-1991471052",
+    "text": "بامبرز"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/U0hf8XY8PXv0u2zN1VEotorUp8pC1BpU9zAemDKk.jpg",
+    "link": "https://ibrand.com.sa/ar/bioderma-b/brand-2088847741",
+    "text": "بيودرما"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/NwnzlA33mtcAJ3fMkzuMc94LSLVFYalXLGzTmZre.jpg",
+    "link": "https://ibrand.com.sa/ar/similac/brand-85731879",
+    "text": "سيميلاك"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/niw53XuPapLQN4wwCtko1oKPhI1yXcmf1uyMHG65.png",
+    "link": "https://ibrand.com.sa/ar/vaseline/brand-260951332",
+    "text": "فازلين"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/SdZ6id5ddBpDx8qbm9uVlvXbrtd8J4zS8LEXNPkc.png",
+    "link": "https://ibrand.com.sa/ar/baby-joy/brand-1033940699",
+    "text": "بيبي جوي"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/MTs58qKt7yLsvWWWoAjeUdIPlaNac0mKuIA2PVAp.png",
+    "link": "https://ibrand.com.sa/ar/johnsons/brand-301818073",
+    "text": "جونسون"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/1h04fUQ6QuRJ1qtBuJcqodBqpmxaiDnpSYQF59bA.jpg",
+    "link": "https://ibrand.com.sa/ar/parodontax/brand-1207874937",
+    "text": "بارودونتكس"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/G5CqWIeFnLgUG1Aud72d5zjaVgefHk8Pzj9pC0LE.png",
+    "link": "https://ibrand.com.sa/ar/dove/brand-1014432379",
+    "text": "دوف"
+   },
+   {
+    "image": "https://cdn.salla.sa/yKErG/PL55REvHDHj8adGxQNVdUS3Cgpw9a53gtEJgenYM.jpg",
+    "link": "https://ibrand.com.sa/ar/sensodyne/brand-450422568",
+    "text": "سنسوداين"
+   }
+  ]
+ },
+ {
+  "order": 108,
+  "visible_order": 83,
+  "id": 878855146,
+  "label": "آراء العملاء",
+  "type": "آراء العملاء",
+  "najm_slug": "testimonial",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "title": "آراء العملاء",
+   "limit": "30",
+   "sort": "top_rating",
+   "type": "store"
+  },
+  "items": []
+ },
+ {
+  "order": 109,
+  "visible_order": 84,
+  "id": 2051000015,
+  "label": "أسئلة على البال؟",
+  "type": "أسئلة شائعة",
+  "najm_slug": "bundle_component",
+  "device": "الاثنان",
+  "id_matched_by": "component-id",
+  "settings": {
+   "ar": {
+    "title": "أسئلة على البال؟"
+   },
+   "questions": [
+    {
+     "ar": {
+      "answer": "نوفر عدة طرق دفع آمنة ومريحة، تشمل: الدفع عند الاستلام، البطاقات الائتمانية (فيزا، ماستر كارد)، والمحافظ الإلكترونية مثل ميس باي، تابي، وتمارا.",
+      "question": "ما هي طرق الدفع المتاحة؟"
+     },
+     "answer": "نوفر عدة طرق دفع آمنة ومريحة، تشمل: الدفع عند الاستلام، البطاقات الائتمانية (فيزا، ماستر كارد)، والمحافظ الإلكترونية مثل ميس باي، تابي، وتمارا.",
+     "question": "ما هي طرق الدفع المتاحة؟"
+    },
+    {
+     "ar": {
+      "answer": "ستغرق عملية التوصيل يوم واحد في المدن التي تتواجد فيها فروعنا، وطلبات الشحن إلى باقي المناطق تستغرق من 2 إلى 5 أيام عمل.",
+      "question": "كم تستغرق عملية التوصيل؟"
+     },
+     "answer": "ستغرق عملية التوصيل يوم واحد في المدن التي تتواجد فيها فروعنا، وطلبات الشحن إلى باقي المناطق تستغرق من 2 إلى 5 أيام عمل.",
+     "question": "كم تستغرق عملية التوصيل؟"
+    },
+    {
+     "ar": {
+      "answer": "نعم، يمكن استبدال أو إرجاع المنتج بشرط أن يكون بحالته الأصلية وخلال 7 أيام من تاريخ الشراء.",
+      "question": "هل يمكنني إرجاع أو استبدال المنتج؟"
+     },
+     "answer": "نعم، يمكن استبدال أو إرجاع المنتج بشرط أن يكون بحالته الأصلية وخلال 7 أيام من تاريخ الشراء.",
+     "question": "هل يمكنني إرجاع أو استبدال المنتج؟"
+    },
+    {
+     "ar": {
+      "answer": "بعد تأكيد الطلب وشحنه، ستتلقى رسالة نصية وبريد إلكتروني يحتوي على رقم التتبع. يمكنك استخدام هذا الرقم لتتبع طلبك على موقع شركة الشحن أو من خلال صفحة 'طلباتي' في حسابك.",
+      "question": "كيف يمكنني تتبع طلبي؟"
+     },
+     "answer": "بعد تأكيد الطلب وشحنه، ستتلقى رسالة نصية وبريد إلكتروني يحتوي على رقم التتبع. يمكنك استخدام هذا الرقم لتتبع طلبك على موقع شركة الشحن أو من خلال صفحة 'طلباتي' في حسابك.",
+     "question": "كيف يمكنني تتبع طلبي؟"
+    }
+   ],
+   "custom_css": "",
+   "border_color": "#e5e7eb",
+   "question_color": "#111111",
+   "question_bg_color": "#ffffff",
+   "title": "أسئلة على البال؟"
+  },
+  "items": []
+ }
+]
