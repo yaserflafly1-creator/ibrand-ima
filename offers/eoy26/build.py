@@ -7,7 +7,7 @@ D31M = '2027-04-01T00:00:00+03:00'  # 31/3/2027
 I = {
  'bj-jumbo': ['بيبي جوي جامبو', 'baby-joy-size-3-box-jumbo-104-diaper/p370092566', D15, 1],
  'nido1': ['نيدو 1 بلس بالعسل', 'nido-baby-formula-no-1-plus-honey-natural-1-3-years-1800-g/p231600668', D15, 1],
- 'nan3': ['نان 3', 'nan-milk-3-1800-g/p1843147763', D15, 0],  # no discount active in Salla yet
+ 'nan3': ['نان 3', 'nan-milk-3-1800-g/p1843147763', D15, 1],  # discount active (179.95) until 15/12
  'bj-olive': ['بيبي جوي أوليف', '50-baby-joy-olive-oil-large-pack-jumbo/p420170066', D15, 1],
  'bj-wipes': ['مناديل بيبي جوي', 'baby-joy-wet-wipes-skin-sensitive-76-pcs/p348459308', D15, 1],
  'similac1': ['سيميلاك جولد 1', 'similac-gold-milk-infant-1-800-g/p856579780', D15, 1],
