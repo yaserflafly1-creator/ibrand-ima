@@ -62,3 +62,21 @@ if __name__ == '__main__':
         open('/home/claude/ibrand-ima/offers/eoy26/%s.html' % sid, 'w').write(h)
         open('/tmp/claude-0/-home-claude/5e07226e-4add-598a-9b4b-c7ba18ad819e/scratchpad/%s.js' % sid, 'w').write(h.split('-js">')[1].split('</script>')[0])
         print(sid, len(h))
+
+
+def build_json():
+    import re
+    data = {
+        'cdn': C,
+        'base': 'https://ibrand.com.sa/ar/',
+        'badge': 'نهاية العام',
+        'all_url': '-/c875118918',
+        'items': {k: {'alt': v[0], 'url': v[1], 'until': v[2] or None, 'on': bool(v[3])} for k, v in I.items()},
+        'groups': {g: {'title': re.sub(r'</?b>', '*', t), 'rows': rows} for g, (t, rows) in GROUPS.items()},
+    }
+    open('/home/claude/ibrand-ima/offers/eoy26/data.json', 'w').write(json.dumps(data, ensure_ascii=False, indent=1))
+    return data
+
+
+if __name__ == '__main__':
+    build_json()
