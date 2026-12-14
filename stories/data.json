@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07T11:21:25.090Z",
+ "updated": "2026-12-14T09:21:55.982Z",
  "stories": [
   {
    "id": "ibrand",
@@ -8,37 +8,102 @@
    "cover": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@19926f140647dcb7f617f484197b331e8f695c45/stories/media/g-c.webp",
    "slides": [
     {
-     "id": "xmxd6jfp9xph",
+     "id": "xmxn2c5onde7",
      "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@f672beea113e0e96b17d3a19cb77f0309ae16e28/stories/media/imxd6jdqgfp1.webp",
-     "t": "2026-12-07T11:21:11.997Z"
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@8ad1eaa026526a39a48fa74862089323bb149204/stories/media/imxn2c3ju3ad.webp",
+     "t": "2026-12-14T09:21:15.719Z"
     },
     {
-     "id": "xmxd6jhreqb0",
+     "id": "xmxn2c7xz558",
      "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@c4aec1bb7f92de66cdaa4c2c468210cc1dbb9c64/stories/media/imxd6jftpm4c.webp",
-     "t": "2026-12-07T11:21:14.666Z"
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@aa882ae9b7728f6a86cc4998516babedd9730036/stories/media/imxn2c5u49b7.webp",
+     "t": "2026-12-14T09:21:18.647Z"
     },
     {
-     "id": "xmxd6jju7g76",
+     "id": "xmxn2ca1srr3",
      "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@86c26a9fd68a5ae5e80fb9f7e781a2d1da4166c3/stories/media/imxd6jhynk41.webp",
-     "t": "2026-12-07T11:21:17.359Z"
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@6697897b6d85c4fa443803f3d622b0e19a3e2624/stories/media/imxn2c82o78n.webp",
+     "t": "2026-12-14T09:21:21.376Z"
     },
     {
-     "id": "xmxd6jm2bkxz",
+     "id": "xmxn2cbwp2dv",
      "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@f3d38aaec78f3ae686c0948b9a9cc312f37bcb75/stories/media/imxd6jk6uw67.webp",
-     "t": "2026-12-07T11:21:20.243Z"
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@5a487d78bfd008288b6ac46968c8c79a7e3934dd/stories/media/imxn2ca657ec.webp",
+     "t": "2026-12-14T09:21:23.785Z"
     },
     {
-     "id": "xmxd6jnvkhfv",
+     "id": "xmxn2cdgvkjw",
      "type": "image",
-     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@c22f6f064eb29995e90f62bb243024278e9011d3/stories/media/imxd6jmbd2f1.webp",
-     "t": "2026-12-07T11:21:22.592Z"
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@7e6fd645907896adafe0ccb289b9ce2dfe9c8dcc/stories/media/imxn2cc029hx.webp",
+     "t": "2026-12-14T09:21:25.807Z"
+    },
+    {
+     "id": "xmxn2cfetgrb",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@ef8bff348234b7fc5634a657947c5d8a881f59b4/stories/media/imxn2cdlwyhs.webp",
+     "t": "2026-12-14T09:21:28.325Z"
+    },
+    {
+     "id": "xmxn2ch2dj7k",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@63e54b2b7204525cf451436c71b671d1a01701e9/stories/media/imxn2cfjl6xz.webp",
+     "t": "2026-12-14T09:21:30.469Z"
+    },
+    {
+     "id": "xmxn2ciyncyw",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@45a8dc1440db8a8632641cf7b302827e1abe78a4/stories/media/imxn2ch6ysl0.webp",
+     "t": "2026-12-14T09:21:32.927Z"
+    },
+    {
+     "id": "xmxn2cl7i7xy",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@5001be657bb8b2a13f00f56b9375b6ed930ef0b1/stories/media/imxn2cj36p5g.webp",
+     "t": "2026-12-14T09:21:35.838Z"
+    },
+    {
+     "id": "xmxn2cmwgqrb",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@5aa62afba57d6e24baa16f107c74de89cbbab633/stories/media/imxn2clbnw89.webp",
+     "t": "2026-12-14T09:21:38.032Z"
+    },
+    {
+     "id": "xmxn2cpazahs",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@c96996322aaabe10c53002ba791d8aa490d3278b/stories/media/imxn2cn13gzg.webp",
+     "t": "2026-12-14T09:21:41.147Z"
+    },
+    {
+     "id": "xmxn2cr8v3kz",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@c3231976f5784b10812ebb425779353d485aca2a/stories/media/imxn2cpfkytw.webp",
+     "t": "2026-12-14T09:21:43.663Z"
+    },
+    {
+     "id": "xmxn2ct5oec2",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@f98410c0e95abaa73770fa07e4f8377e7ee738bd/stories/media/imxn2crd5avx.webp",
+     "t": "2026-12-14T09:21:46.140Z"
+    },
+    {
+     "id": "xmxn2cuy3cxh",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@c6f38d4c523efc3ea0e8de0704a5363c430dad2a/stories/media/imxn2ctaep4d.webp",
+     "t": "2026-12-14T09:21:48.459Z"
+    },
+    {
+     "id": "xmxn2cws3czq",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@ea8dd9c81ba06aabf4d56bc448e576a03c7de25d/stories/media/imxn2cv2c4qc.webp",
+     "t": "2026-12-14T09:21:50.835Z"
+    },
+    {
+     "id": "xmxn2cytftz4",
+     "type": "image",
+     "src": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@a5bdb50ec1ab393eadbe95acd295a3ffdd5318a4/stories/media/imxn2cwww3w6.webp",
+     "t": "2026-12-14T09:21:53.475Z"
     }
-   ],
-   "ttl": 24
+   ]
   },
   {
    "id": "mag",
