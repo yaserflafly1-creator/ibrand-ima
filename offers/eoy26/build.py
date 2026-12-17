@@ -3,17 +3,18 @@ C = 'https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@156d74aaad65e31
 D15 = '2026-12-16T00:00:00+03:00'   # offers end 15/12 (per offer file 08122026)
 D5J = '2027-01-06T00:00:00+03:00'   # Care Expo ends 5/1
 D31M = '2027-04-01T00:00:00+03:00'  # 31/3/2027
-# key: [alt, link, hide-at, on]
+D20 = '2026-12-20T00:30:00+03:00'   # offers paused 16-19/12, back 20/12 00:05 -> show 00:30
+# key: [alt, link, hide-at, on, show-from]
 I = {
- 'bj-jumbo': ['بيبي جوي جامبو', '-/c1853063281', D5J, 1],
- 'nido1': ['نيدو 1 بلس بالعسل', 'nido-baby-formula-no-1-plus-honey-natural-1-3-years-1800-g/p231600668', D5J, 1],
- 'nan3': ['نان 3', '-/c2034534521', D5J, 1],  # discount active (179.95) until 15/12
- 'bj-olive': ['بيبي جوي أوليف', '-/c1853063281', D5J, 1],
- 'bj-wipes': ['مناديل بيبي جوي', '-/c1853063281', D5J, 1],
- 'similac1': ['سيميلاك جولد 1', '-/c1569802879', D5J, 1],
- 'johnson': ['جونسون شامبو أطفال', '-/c837749885', D5J, 1],
- 'mrtommy': ['مستر تومي', '-/c796813688', D5J, 1],
- 'humana': ['هيومانا بيبي ميل', '-/c1260492666', D5J, 1],
+ 'bj-jumbo': ['بيبي جوي جامبو', '-/c1853063281', D5J, 1, D20],
+ 'nido1': ['نيدو 1 بلس بالعسل', 'nido-baby-formula-no-1-plus-honey-natural-1-3-years-1800-g/p231600668', D15, 1],  # Nido offer ended 15/12 (not in extension list)
+ 'nan3': ['نان 3', '-/c2034534521', D5J, 1, D20],  # discount active (179.95) until 15/12
+ 'bj-olive': ['بيبي جوي أوليف', '-/c1853063281', D5J, 1, D20],
+ 'bj-wipes': ['مناديل بيبي جوي', '-/c1853063281', D5J, 1, D20],
+ 'similac1': ['سيميلاك جولد 1', '-/c1569802879', D5J, 1, D20],
+ 'johnson': ['جونسون شامبو أطفال', '-/c837749885', D5J, 1, D20],
+ 'mrtommy': ['مستر تومي', '-/c796813688', D5J, 1, D20],
+ 'humana': ['هيومانا بيبي ميل', '-/c1260492666', D5J, 1, D20],
  'dermabella': ['ديرما بيلا', '-/c621721211', D5J, 1],
  'biocystine': ['بيوسيستين', 'biocystine-120-tablets/p365939634', D31M, 1],
  'caroxa': ['كاروكسا سكار جل', 'caroxa-scar-gel-30-g/p1935590838', D31M, 1],
@@ -37,7 +38,7 @@ CSS = ('.ib-ey{margin:18px 0}.ib-ey__h{display:flex;align-items:center;justify-c
  '@media(min-width:768px){.ib-ey{margin:26px 0}.ib-ey__s img{aspect-ratio:1920/500}.ib-ey__b+.ib-ey__b{margin-top:16px}.ib-ey__2{gap:16px}.ib-ey__q{flex-basis:calc(50% - 8px)}.ib-ey__3 .ib-ey__q{flex-basis:calc((100% - 32px)/3)}.ib-ey__q img{aspect-ratio:700/300}}'
  '@media(max-width:767px){.ib-ey__h h2{font-size:18px}.ib-ey__h a{padding:6px 11px;font-size:11.5px}.ib-ey__t{border-radius:14px}.ib-ey__2{gap:10px}.ib-ey__q{flex-basis:calc(50% - 5px);border-radius:14px}.ib-ey__3 .ib-ey__q{flex-basis:calc((100% - 20px)/3);border-radius:12px}.ib-ey__a{width:30px;height:30px;font-size:20px}.ib-ey__al{left:6px}.ib-ey__ar{right:6px}}')
 
-JS = r"""(function(){try{var R=document.getElementById('%(id)s');if(!R||R.__d)return;R.__d=1;var DEV='%(dev)s',HOST=R.parentNode;if(DEV){var mq=window.matchMedia('(min-width:768px)').matches;if((DEV==='m')===mq){HOST.style.display='none';return}}var C='%(cdn)s',U='https://ibrand.com.sa/ar/',I=%(items)s,B=%(blocks)s,now=Date.now();var ok=function(k){var x=I[k];return x&&x[3]&&(!x[2]||now<Date.parse(x[2]))};var pic=function(k,c){var x=I[k];return '<a class="'+c+'" href="'+U+x[1]+'"><picture><source media="(min-width:768px)" srcset="'+C+k+'-w.webp"><img src="'+C+k+'-m.webp" alt="'+x[0]+' - عروض نهاية العام" loading="lazy" decoding="async"></picture></a>'};var h='',car=[];B.forEach(function(b){var ks=b[1].filter(ok);if(!ks.length)return;if(b[0]==='d'){h+='<div class="ib-ey__b ib-ey__2'+(ks.length>2?' ib-ey__3':'')+'">'+ks.map(function(k){return pic(k,'ib-ey__q')}).join('')+'</div>';return}h+='<div class="ib-ey__b"><div class="ib-ey__w"><div class="ib-ey__t">'+ks.map(function(k){return pic(k,'ib-ey__s')}).join('')+'</div>'+(ks.length>1?'<button type="button" class="ib-ey__a ib-ey__al" aria-label="السابق">&#8249;</button><button type="button" class="ib-ey__a ib-ey__ar" aria-label="التالي">&#8250;</button>':'')+'</div>'+(ks.length>1?'<div class="ib-ey__d">'+ks.map(function(){return '<i></i>'}).join('')+'</div>':'')+'</div>';if(ks.length>1)car.push(1)});if(!h){HOST.style.display='none';return}R.querySelector('.ib-ey__x').innerHTML=h;[].forEach.call(R.querySelectorAll('.ib-ey__t'),function(t){var w=t.parentNode,d=w.nextElementSibling;if(!d)return;var dots=d.children,n=dots.length,cur=0,vis=0,hold=0;var mark=function(i){cur=i;for(var k=0;k<n;k++)dots[k].className=k===i?'on':''};var go=function(i){t.scrollTo({left:i*t.clientWidth,behavior:'smooth'});mark(i)};mark(0);var st;t.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(function(){mark(Math.round(t.scrollLeft/t.clientWidth))},80)},{passive:true});d.addEventListener('click',function(e){var i=[].indexOf.call(dots,e.target);if(i>-1){go(i);hold=Date.now()}});w.querySelector('.ib-ey__al').addEventListener('click',function(){go((cur-1+n)%%n);hold=Date.now()});w.querySelector('.ib-ey__ar').addEventListener('click',function(){go((cur+1)%%n);hold=Date.now()});['touchstart','mouseenter'].forEach(function(ev){t.addEventListener(ev,function(){hold=Date.now()},{passive:true})});if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(t);else vis=1;setInterval(function(){if(vis&&!document.hidden&&Date.now()-hold>6000)go((cur+1)%%n)},5000)})}catch(e){}})();"""
+JS = r"""(function(){try{var R=document.getElementById('%(id)s');if(!R||R.__d)return;R.__d=1;var DEV='%(dev)s',HOST=R.parentNode;if(DEV){var mq=window.matchMedia('(min-width:768px)').matches;if((DEV==='m')===mq){HOST.style.display='none';return}}var C='%(cdn)s',U='https://ibrand.com.sa/ar/',I=%(items)s,B=%(blocks)s,now=Date.now();var ok=function(k){var x=I[k];return x&&x[3]&&(!x[2]||now<Date.parse(x[2]))&&(!x[4]||now>=Date.parse(x[4]))};var pic=function(k,c){var x=I[k];return '<a class="'+c+'" href="'+U+x[1]+'"><picture><source media="(min-width:768px)" srcset="'+C+k+'-w.webp"><img src="'+C+k+'-m.webp" alt="'+x[0]+' - عروض نهاية العام" loading="lazy" decoding="async"></picture></a>'};var h='',car=[];B.forEach(function(b){var ks=b[1].filter(ok);if(!ks.length)return;if(b[0]==='d'){h+='<div class="ib-ey__b ib-ey__2'+(ks.length>2?' ib-ey__3':'')+'">'+ks.map(function(k){return pic(k,'ib-ey__q')}).join('')+'</div>';return}h+='<div class="ib-ey__b"><div class="ib-ey__w"><div class="ib-ey__t">'+ks.map(function(k){return pic(k,'ib-ey__s')}).join('')+'</div>'+(ks.length>1?'<button type="button" class="ib-ey__a ib-ey__al" aria-label="السابق">&#8249;</button><button type="button" class="ib-ey__a ib-ey__ar" aria-label="التالي">&#8250;</button>':'')+'</div>'+(ks.length>1?'<div class="ib-ey__d">'+ks.map(function(){return '<i></i>'}).join('')+'</div>':'')+'</div>';if(ks.length>1)car.push(1)});if(!h){HOST.style.display='none';return}R.querySelector('.ib-ey__x').innerHTML=h;[].forEach.call(R.querySelectorAll('.ib-ey__t'),function(t){var w=t.parentNode,d=w.nextElementSibling;if(!d)return;var dots=d.children,n=dots.length,cur=0,vis=0,hold=0;var mark=function(i){cur=i;for(var k=0;k<n;k++)dots[k].className=k===i?'on':''};var go=function(i){t.scrollTo({left:i*t.clientWidth,behavior:'smooth'});mark(i)};mark(0);var st;t.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(function(){mark(Math.round(t.scrollLeft/t.clientWidth))},80)},{passive:true});d.addEventListener('click',function(e){var i=[].indexOf.call(dots,e.target);if(i>-1){go(i);hold=Date.now()}});w.querySelector('.ib-ey__al').addEventListener('click',function(){go((cur-1+n)%%n);hold=Date.now()});w.querySelector('.ib-ey__ar').addEventListener('click',function(){go((cur+1)%%n);hold=Date.now()});['touchstart','mouseenter'].forEach(function(ev){t.addEventListener(ev,function(){hold=Date.now()},{passive:true})});if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(t);else vis=1;setInterval(function(){if(vis&&!document.hidden&&Date.now()-hold>6000)go((cur+1)%%n)},5000)})}catch(e){}})();"""
 
 
 def build(grp, dev):
@@ -71,7 +72,7 @@ def build_json():
         'base': 'https://ibrand.com.sa/ar/',
         'badge': 'نهاية العام',
         'all_url': '-/c875118918',
-        'items': {k: {'alt': v[0], 'url': v[1], 'until': v[2] or None, 'on': bool(v[3])} for k, v in I.items()},
+        'items': {k: {'alt': v[0], 'url': v[1], 'until': v[2] or None, 'from': (v[4] if len(v) > 4 else None), 'on': bool(v[3])} for k, v in I.items()},
         'groups': {g: {'title': re.sub(r'</?b>', '*', t), 'rows': rows} for g, (t, rows) in GROUPS.items()},
     }
     open('/home/claude/ibrand-ima/offers/eoy26/data.json', 'w').write(json.dumps(data, ensure_ascii=False, indent=1))
