@@ -3,7 +3,7 @@ C = 'https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@156d74aaad65e31
 D15 = '2026-12-16T00:00:00+03:00'   # offers end 15/12 (per offer file 08122026)
 D5J = '2027-01-06T00:00:00+03:00'   # Care Expo ends 5/1
 D31M = '2027-04-01T00:00:00+03:00'  # 31/3/2027
-D20 = '2026-12-20T00:30:00+03:00'   # offers paused 16-19/12, back 20/12 00:05 -> show 00:30
+D20 = '2027-01-06T00:00:00+03:00'   # HOLD: offers not live at 20/12 00:40 -> hidden until discounts confirmed
 # key: [alt, link, hide-at, on, show-from]
 I = {
  'bj-jumbo': ['بيبي جوي جامبو', '-/c1853063281', D5J, 1, D20],
