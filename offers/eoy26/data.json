@@ -1,5 +1,5 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@156d74aaad65e316bcf1c24a65e5c5496fe41950/offers/eoy26/",
+ "cdn": "https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@ccb393e6150a42620c75d421e3e17716b5fc2b4a/offers/eoy26/",
  "base": "https://ibrand.com.sa/ar/",
  "badge": "نهاية العام",
  "all_url": "-/c875118918",
@@ -14,7 +14,7 @@
   "nido1": {
    "alt": "نيدو 1 بلس بالعسل",
    "url": "nido-baby-formula-no-1-plus-honey-natural-1-3-years-1800-g/p231600668",
-   "until": "2026-12-16T00:00:00+03:00",
+   "until": "2027-01-06T00:00:00+03:00",
    "from": null,
    "on": true
   },
@@ -65,7 +65,7 @@
    "url": "-/c1260492666",
    "until": "2027-01-06T00:00:00+03:00",
    "from": "2026-12-20T09:00:00+03:00",
-   "on": false
+   "on": true
   },
   "dermabella": {
    "alt": "ديرما بيلا",
