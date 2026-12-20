@@ -1,5 +1,5 @@
 import json, sys
-C = 'https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@ccb393e6150a42620c75d421e3e17716b5fc2b4a/offers/eoy26/'
+C = 'https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@dd7e6e0b1de92a3f26b5e927a4d3da5a58207050/offers/eoy26/'
 D15 = '2026-12-16T00:00:00+03:00'   # offers end 15/12 (per offer file 08122026)
 D5J = '2027-01-06T00:00:00+03:00'   # Care Expo ends 5/1
 D31M = '2027-04-01T00:00:00+03:00'  # 31/3/2027
