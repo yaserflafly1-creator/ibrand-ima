@@ -6,24 +6,30 @@ D31M = '2027-04-01T00:00:00+03:00'  # 31/3/2027
 D20 = '2026-12-20T09:00:00+03:00'   # discounts confirmed live 20/12 09:00
 # key: [alt, link, hide-at, on, show-from]
 I = {
- 'bj-jumbo': ['بيبي جوي جامبو', '-/c1853063281', D5J, 1, D20],
- 'nido1': ['نيدو 1 بلس بالعسل', 'nido-baby-formula-no-1-plus-honey-natural-1-3-years-1800-g/p231600668', D5J, 1],  # 10% back until 5/1
- 'nan3': ['نان 3', '-/c2034534521', D5J, 1, D20],  # discount active (179.95) until 15/12
- 'bj-olive': ['بيبي جوي أوليف', '-/c1853063281', D5J, 1, D20],
- 'bj-wipes': ['مناديل بيبي جوي', '-/c1853063281', D5J, 1, D20],
- 'similac1': ['سيميلاك جولد 1', '-/c1569802879', D5J, 1, D20],
- 'johnson': ['جونسون شامبو أطفال', '-/c837749885', D5J, 1, D20],
- 'mrtommy': ['مستر تومي', '-/c796813688', D5J, 1, D20],
- 'humana': ['هيومانا بيبي ميل', '-/c1260492666', D5J, 1, D20],  # 1+40% promotion (second piece)
- 'dermabella': ['ديرما بيلا', '-/c621721211', D5J, 1],
+ 'bj-jumbo': ['بيبي جوي حفاضات جامبو', '-/c1853063281', D5J, 1, D20],  # 79.95
+ 'bj-olive': ['بيبي جوي أوليف', '-/c1853063281', D5J, 1, D20],  # 1+50%
+ 'humana': ['هيومانا بيبي ميل', '-/c1260492666', D5J, 1, D20],  # 1+40%
+ 'fabimilk': ['فابي ميلك 2 و 3', 'fabi/brand-1145459362', D5J, 1],  # 15% on 900/1700
+ 'similac1': ['سيميلاك جولد 1 - 1600 جم', '-/c1569802879', D5J, 1, D20],  # 15%
+ 'nan3': ['نان حليب أطفال 2 و 3', '-/c2034534521', D5J, 1, D20],  # 10%
+ 'mrtommy': ['مستر تومي', '-/c796813688', D5J, 1, D20],  # 50%
+ 'nido1': ['نيدو 1 بلس بالعسل', 'nido-baby-formula-no-1-plus-honey-natural-1-3-years-1800-g/p231600668', D5J, 1],  # old design
+ 'bj-wipes': ['مناديل بيبي جوي', '-/c1853063281', D5J, 1, D20],  # 1+50%
+ 'babyskin': ['بيبي سكين', 'baby-skin/brand-354145697', D5J, 1],  # 1+50%
+ 'johnson': ['جونسون شامبو أطفال', '-/c837749885', D5J, 1, D20],  # old design
+ 'ivatherm': ['إيفا ثيرم', 'eva-therm/brand-2091706914', D5J, 1],  # 70%
+ 'collagenat': ['كولاجينات قناع إكسترا ريبير للشعر', 'collagenat-mask-extra-repair-hair-200-ml/p1749457671', D5J, 1],  # 44.95
+ 'biofar': ['بيوفار مكملات غذائية', 'biofar/brand-1982086109', D5J, 1],  # 50%
+ 'trq': ['تي آر كيو فيتامين د3 وفيتامينات متعددة', 'search?q=%D8%AA%D9%8A%20%D8%A3%D8%B1%20%D9%83%D9%8A%D9%88', D5J, 1],  # 31.95 / 41.95
+ 'dermabella': ['ديرما بيلا', '-/c621721211', D5J, 1],  # old design
  'biocystine': ['بيوسيستين', 'biocystine-120-tablets/p365939634', D31M, 1],
  'caroxa': ['كاروكسا سكار جل', 'caroxa-scar-gel-30-g/p1935590838', D31M, 1],
  'supra': ['سوبرا', 'supra-120-capsule/p951251840', D31M, 1],
  'forta': ['فورتا', 'forta-6-mg-30-bag/p489569372', D31M, 0],  # out of stock
 }
 GROUPS = {
- 'k': ['عروض <b>الأم والطفل</b>', [['w', ['bj-jumbo']], ['d', ['similac1', 'johnson']], ['w', ['nido1', 'nan3']], ['d', ['mrtommy', 'humana']], ['w', ['bj-olive', 'bj-wipes']]]],
- 'b': ['عروض <b>الصحة والعناية</b>', [['w', ['dermabella']], ['d', ['biocystine', 'caroxa', 'supra', 'forta']]]],
+ 'k': ['عروض <b>الأم والطفل</b>', [['w', ['bj-jumbo', 'bj-olive']], ['d', ['humana', 'fabimilk']], ['w', ['similac1', 'nan3', 'mrtommy', 'nido1']], ['d', ['bj-wipes', 'babyskin', 'johnson']]]],
+ 'b': ['عروض <b>الصحة والعناية</b>', [['w', ['ivatherm', 'collagenat', 'biofar', 'trq', 'dermabella']], ['d', ['biocystine', 'caroxa', 'supra', 'forta']]]],
 }
 CSS = ('.ib-ey{margin:18px 0}.ib-ey__h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}'
  '.ib-ey__h h2{margin:0;font-size:22px;font-weight:900;color:#202848;display:flex;align-items:center;gap:8px}.ib-ey__h h2 b{color:#ee2a67}'
