@@ -3,7 +3,7 @@ C = 'https://cdn.jsdelivr.net/gh/yaserflafly1-creator/ibrand-ima@156d74aaad65e31
 D15 = '2026-12-16T00:00:00+03:00'   # offers end 15/12 (per offer file 08122026)
 D5J = '2027-01-06T00:00:00+03:00'   # Care Expo ends 5/1
 D31M = '2027-04-01T00:00:00+03:00'  # 31/3/2027
-D20 = '2027-01-06T00:00:00+03:00'   # HOLD: offers not live at 20/12 00:40 -> hidden until discounts confirmed
+D20 = '2026-12-20T09:00:00+03:00'   # discounts confirmed live 20/12 09:00
 # key: [alt, link, hide-at, on, show-from]
 I = {
  'bj-jumbo': ['بيبي جوي جامبو', '-/c1853063281', D5J, 1, D20],
@@ -14,7 +14,7 @@ I = {
  'similac1': ['سيميلاك جولد 1', '-/c1569802879', D5J, 1, D20],
  'johnson': ['جونسون شامبو أطفال', '-/c837749885', D5J, 1, D20],
  'mrtommy': ['مستر تومي', '-/c796813688', D5J, 1, D20],
- 'humana': ['هيومانا بيبي ميل', '-/c1260492666', D5J, 1, D20],
+ 'humana': ['هيومانا بيبي ميل', '-/c1260492666', D5J, 0, D20],  # no discount on 20/12 09:00 - hidden
  'dermabella': ['ديرما بيلا', '-/c621721211', D5J, 1],
  'biocystine': ['بيوسيستين', 'biocystine-120-tablets/p365939634', D31M, 1],
  'caroxa': ['كاروكسا سكار جل', 'caroxa-scar-gel-30-g/p1935590838', D31M, 1],
